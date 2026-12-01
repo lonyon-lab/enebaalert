@@ -1,9 +1,7 @@
 {
-  "ultima_actualizacion": "2026-12-01T12:45:03.885288+00:00",
+  "ultima_actualizacion": "2026-12-01T12:55:48.146540+00:00",
   "tipo_cambio": 55.33,
-  "precios": {
-    "300": 5.32
-  },
+  "precios": {},
   "tipos_fiat": {
     "EUR": 0.018072,
     "GBP": 0.015084,
