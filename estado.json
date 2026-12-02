@@ -8,8 +8,8 @@
       "api_error_alertado": false
     },
     "BRL": {
-      "ultimo_ratio_alertado": 6.8493150684931505,
-      "sobre_umbral": true,
+      "ultimo_ratio_alertado": null,
+      "sobre_umbral": false,
       "bajo_umbral_bajo": false,
       "sin_datos_alertado": false,
       "api_error_alertado": false
@@ -36,8 +36,8 @@
       "api_error_alertado": false
     },
     "SAR": {
-      "ultimo_ratio_alertado": 4.374453193350831,
-      "sobre_umbral": true,
+      "ultimo_ratio_alertado": null,
+      "sobre_umbral": false,
       "bajo_umbral_bajo": false,
       "sin_datos_alertado": false,
       "api_error_alertado": false
@@ -45,13 +45,13 @@
     "TWD": {
       "ultimo_ratio_alertado": null,
       "sobre_umbral": false,
-      "bajo_umbral_bajo": false,
+      "bajo_umbral_bajo": true,
       "sin_datos_alertado": false,
       "api_error_alertado": false
     },
     "HKD": {
-      "ultimo_ratio_alertado": 9.003601440576231,
-      "sobre_umbral": true,
+      "ultimo_ratio_alertado": null,
+      "sobre_umbral": false,
       "bajo_umbral_bajo": false,
       "sin_datos_alertado": false,
       "api_error_alertado": false
@@ -11971,6 +11971,69 @@
       "mejor_ratio": 167.79,
       "mejor_valor": 3000,
       "mejor_precio_eur": 17.88
+    },
+    {
+      "moneda": "TRY",
+      "timestamp": "2026-12-02T04:33:16.189784+00:00",
+      "mejor_ratio": 54.15,
+      "mejor_valor": 300,
+      "mejor_precio_eur": 5.54
+    },
+    {
+      "moneda": "BRL",
+      "timestamp": "2026-12-02T04:33:16.189784+00:00",
+      "mejor_ratio": 6.49,
+      "mejor_valor": 5,
+      "mejor_precio_eur": 0.77
+    },
+    {
+      "moneda": "CLP",
+      "timestamp": "2026-12-02T04:33:16.189784+00:00",
+      "mejor_ratio": 769.23,
+      "mejor_valor": 10000,
+      "mejor_precio_eur": 13.0
+    },
+    {
+      "moneda": "COP",
+      "timestamp": "2026-12-02T04:33:16.189784+00:00",
+      "mejor_ratio": 3520.3,
+      "mejor_valor": 150000,
+      "mejor_precio_eur": 42.61
+    },
+    {
+      "moneda": "ZAR",
+      "timestamp": "2026-12-02T04:33:16.189784+00:00",
+      "mejor_ratio": 18.26,
+      "mejor_valor": 250,
+      "mejor_precio_eur": 13.69
+    },
+    {
+      "moneda": "SAR",
+      "timestamp": "2026-12-02T04:33:16.189784+00:00",
+      "mejor_ratio": 4.15,
+      "mejor_valor": 50,
+      "mejor_precio_eur": 12.05
+    },
+    {
+      "moneda": "TWD",
+      "timestamp": "2026-12-02T04:33:16.189784+00:00",
+      "mejor_ratio": 31.69,
+      "mejor_valor": 250,
+      "mejor_precio_eur": 7.89
+    },
+    {
+      "moneda": "HKD",
+      "timestamp": "2026-12-02T04:33:16.189784+00:00",
+      "mejor_ratio": 8.55,
+      "mejor_valor": 150,
+      "mejor_precio_eur": 17.54
+    },
+    {
+      "moneda": "JPY",
+      "timestamp": "2026-12-02T04:33:16.189784+00:00",
+      "mejor_ratio": 159.8,
+      "mejor_valor": 10000,
+      "mejor_precio_eur": 62.58
     }
   ],
   "resumenes": {
@@ -11984,7 +12047,7 @@
     },
     "xbox-xbox-live-gift-card-50-try-xbox-live-key-turkey": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-100-try-xbox-live-key-turkey": {
       "tiene_stock": false,
@@ -11992,43 +12055,43 @@
     },
     "xbox-xbox-live-gift-card-300-try-xbox-live-key-turkey": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-5-brl-xbox-live-key-brazil": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-10-brl-xbox-live-key-brazil": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-15-brl-xbox-live-key-brazil": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-20-brl-xbox-live-key-brazil": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-30-brl-xbox-live-key-brazil": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-40-brl-xbox-live-key-brazil": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-50-brl-xbox-live-key-brazil": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-100-brl-xbox-live-key-brazil": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-10-000-clp-xbox-live-key-chile": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-20-000-clp-xbox-live-key-chile": {
       "tiene_stock": false,
@@ -12040,83 +12103,83 @@
     },
     "xbox-xbox-live-gift-card-30-000-cop-key-colombia": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-55-000-cop-key-colombia": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-100-000-cop-key-colombia": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-150-000-cop-key-colombia": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-50-zar-xbox-live-key-south-africa": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-100-zar-xbox-live-key-south-africa": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-120-zar-xbox-live-key-south-africa": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-150-zar-xbox-live-key-south-africa": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-200-zar-xbox-live-key-south-africa": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-250-zar-xbox-live-key-south-africa": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-300-zar-xbox-live-key-south-africa": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-350-zar-xbox-live-key-south-africa": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-450-zar-xbox-live-key-south-africa": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-500-zar-xbox-live-key-south-africa": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-550-zar-xbox-live-key-south-africa": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-600-zar-xbox-live-key-south-africa": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-50-sar-xbox-live-key-saudi-arabia": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-100-usd-xbox-live-key-saudi-arabia": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-200-sar-xbox-live-key-saudi-arabia": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-300-sar-xbox-live-key-saudi-arabia": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-200-twd-xbox-live-key-taiwan": {
       "tiene_stock": false,
@@ -12124,11 +12187,11 @@
     },
     "xbox-xbox-live-gift-card-250-twd-xbox-live-key-taiwan": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-500-twd-xbox-live-key-taiwan": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-1000-twd-xbox-live-key-taiwan": {
       "tiene_stock": false,
@@ -12136,19 +12199,19 @@
     },
     "xbox-xbox-live-gift-card-2000-twd-xbox-live-key-taiwan": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-150-hkd-xbox-live-key-hong-kong": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-300-hkd-xbox-live-key-hong-kong": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-600-hkd-xbox-live-key-hong-kong": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-1000-jpy-xbox-live-key-japan": {
       "tiene_stock": false,
@@ -12160,23 +12223,23 @@
     },
     "xbox-xbox-live-gift-card-2000-jpy-xbox-live-key-japan": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-2500-jpy-xbox-live-key-japan": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-3000-jpy-xbox-live-key-japan": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-5000-jpy-xbox-live-key-japan": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     },
     "xbox-xbox-live-gift-card-10-000-jpy-xbox-live-key-japan": {
       "tiene_stock": true,
-      "ultima_comprobacion": "2026-12-02T04:19:32.823266+00:00"
+      "ultima_comprobacion": "2026-12-02T04:33:16.189784+00:00"
     }
   },
   "sha_error_alertado": false,
@@ -12193,65 +12256,65 @@
   },
   "precios_actuales": {
     "TRY": {
-      "50": 3.16,
-      "300": 5.29
+      "50": 3.31,
+      "300": 5.54
     },
     "BRL": {
-      "5": 0.73,
-      "10": 1.53,
-      "15": 2.31,
-      "20": 3.02,
-      "30": 9.41,
-      "40": 6.08,
-      "50": 7.71,
-      "100": 15.22
+      "5": 0.77,
+      "10": 1.6,
+      "15": 2.42,
+      "20": 3.16,
+      "30": 9.84,
+      "40": 6.36,
+      "50": 8.06,
+      "100": 16.03
     },
     "CLP": {
-      "10000": 12.32
+      "10000": 13.0
     },
     "COP": {
-      "30000": 8.17,
-      "55000": 15.02,
-      "100000": 27.02,
-      "150000": 40.52
+      "30000": 8.53,
+      "55000": 15.82,
+      "100000": 28.48,
+      "150000": 42.61
     },
     "ZAR": {
-      "50": 2.66,
-      "100": 5.34,
-      "120": 6.4,
-      "150": 8.05,
-      "200": 10.7,
-      "250": 12.99,
-      "300": 16.06,
-      "350": 18.86,
-      "450": 24.23,
-      "500": 26.48,
-      "550": 29.62,
-      "600": 32.11
+      "50": 2.78,
+      "100": 5.59,
+      "120": 6.69,
+      "150": 8.42,
+      "200": 11.31,
+      "250": 13.69,
+      "300": 16.91,
+      "350": 19.84,
+      "450": 25.55,
+      "500": 27.92,
+      "550": 31.2,
+      "600": 33.81
     },
     "SAR": {
-      "50": 11.42,
-      "100": 23.58,
-      "200": 46.42,
-      "300": 70.39
+      "50": 12.05,
+      "100": 24.92,
+      "200": 48.78,
+      "300": 73.85
     },
     "TWD": {
-      "250": 7.55,
-      "500": 15.09,
-      "2000": 60.36
+      "250": 7.89,
+      "500": 15.89,
+      "2000": 63.37
     },
     "HKD": {
-      "150": 16.66,
-      "300": 33.96,
-      "600": 67.8
+      "150": 17.54,
+      "300": 35.75,
+      "600": 71.15
     },
     "JPY": {
-      "2000": 11.94,
-      "2500": 14.91,
-      "3000": 17.88,
-      "5000": 29.89,
-      "10000": 59.63
+      "2000": 12.6,
+      "2500": 15.66,
+      "3000": 18.78,
+      "5000": 31.46,
+      "10000": 62.58
     }
   },
-  "ultima_actualizacion": "2026-12-02T04:20:13.511284+00:00"
+  "ultima_actualizacion": "2026-12-02T04:33:56.632523+00:00"
 }
