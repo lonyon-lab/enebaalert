@@ -117,7 +117,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-28T09:03:17.112715+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -180,7 +180,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-28T09:33:17.853745+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -243,7 +243,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-28T10:03:16.104771+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -306,7 +306,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-28T10:33:16.432480+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -369,7 +369,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-28T11:03:15.209940+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -432,7 +432,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-28T11:33:20.631404+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -495,7 +495,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-28T12:03:17.751970+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -558,7 +558,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-28T12:33:17.109195+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -621,7 +621,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-28T13:03:25.531325+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -684,7 +684,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-28T13:33:15.964904+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -747,7 +747,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-28T14:03:18.959502+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -810,7 +810,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-28T14:33:23.552137+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -873,7 +873,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-28T15:03:17.152571+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -936,7 +936,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-28T15:33:17.507134+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -999,7 +999,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-28T16:03:23.768345+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -1062,7 +1062,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-28T16:07:01.321854+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -1125,7 +1125,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-28T16:33:24.020605+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -1188,7 +1188,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-28T17:03:19.014076+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -1251,7 +1251,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-28T17:33:16.704583+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -1314,7 +1314,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-28T18:03:15.036339+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -1377,7 +1377,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-28T18:33:16.043914+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -1440,7 +1440,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-28T19:03:16.215575+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -1503,7 +1503,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-28T19:33:16.191863+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -1566,7 +1566,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-28T20:03:18.937716+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -1629,7 +1629,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-28T20:33:15.658962+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -1692,7 +1692,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-28T21:03:24.900713+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -1755,7 +1755,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-28T21:33:22.883232+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -1818,7 +1818,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-28T22:03:14.862788+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -1881,7 +1881,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-28T22:33:14.976755+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -1944,7 +1944,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-28T23:03:18.033681+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -2007,7 +2007,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-28T23:33:16.145343+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -2070,7 +2070,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T00:03:15.886239+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -2133,7 +2133,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T00:31:23.288358+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -2196,7 +2196,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T00:33:16.966133+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -2259,7 +2259,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T01:03:15.874773+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -2322,7 +2322,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T01:33:15.238433+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -2385,7 +2385,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T02:03:17.656041+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -2448,7 +2448,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T02:33:23.858637+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -2511,7 +2511,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T03:03:21.140815+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -2574,7 +2574,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T03:33:24.320585+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -2637,7 +2637,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T04:03:14.973185+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -2700,7 +2700,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T04:33:21.189477+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -2763,7 +2763,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T05:03:15.877603+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -2826,7 +2826,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T05:33:14.227287+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -2889,7 +2889,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T06:03:14.776044+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -2952,7 +2952,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T06:33:17.737362+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -3015,7 +3015,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T07:03:24.987675+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -3078,7 +3078,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T07:33:24.254658+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -3141,7 +3141,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T08:03:17.055191+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -3204,7 +3204,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T08:33:18.265924+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -3267,7 +3267,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T09:03:19.185530+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -3330,7 +3330,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T09:33:18.016545+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -3393,7 +3393,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T10:03:20.318613+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -3456,7 +3456,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T10:33:16.281212+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -3519,7 +3519,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T11:03:16.759310+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -3582,7 +3582,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T11:33:24.281744+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -3645,7 +3645,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T12:03:15.424781+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -3708,7 +3708,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T12:33:16.968079+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -3771,7 +3771,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T13:03:15.091635+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -3834,7 +3834,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T13:33:18.066447+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -3897,7 +3897,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T14:03:17.124064+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -3960,7 +3960,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T14:33:21.396978+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -4023,7 +4023,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T15:03:18.540561+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -4086,7 +4086,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T15:33:15.356935+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -4149,7 +4149,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T16:03:15.342687+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -4212,7 +4212,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T16:11:16.970793+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -4275,7 +4275,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T16:33:14.878076+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -4338,7 +4338,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T17:03:19.660803+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -4401,7 +4401,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T17:33:20.583345+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -4464,7 +4464,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T18:03:16.908068+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -4527,7 +4527,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T18:33:15.868910+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -4590,7 +4590,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T19:03:21.918378+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -4653,7 +4653,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T19:33:14.703758+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -4716,7 +4716,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T20:03:17.257229+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -4779,7 +4779,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T20:33:17.768313+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -4842,7 +4842,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T21:03:14.365447+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -4905,7 +4905,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T21:33:20.639602+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -4968,7 +4968,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T22:03:15.420372+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -5031,7 +5031,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T22:33:17.685046+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -5094,7 +5094,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T23:03:25.658718+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -5157,7 +5157,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-29T23:33:14.867099+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -5220,7 +5220,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T00:03:16.636131+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -5283,7 +5283,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T00:33:15.444904+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -5346,7 +5346,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T01:03:17.685141+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -5409,7 +5409,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T01:16:53.128349+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -5472,7 +5472,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T01:33:16.196961+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -5535,7 +5535,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T02:03:15.074455+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -5598,7 +5598,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T02:33:27.079896+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -5661,7 +5661,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T03:03:16.479696+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -5724,7 +5724,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T03:33:17.660346+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -5787,7 +5787,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T04:03:15.599212+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -5850,7 +5850,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T04:33:22.585092+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -5913,7 +5913,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T05:03:14.690946+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -5976,7 +5976,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T05:33:15.240101+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -6039,7 +6039,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T06:03:14.950644+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -6102,7 +6102,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T06:33:27.403926+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -6165,7 +6165,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T07:03:16.772503+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -6228,7 +6228,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T07:33:23.567324+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -6291,7 +6291,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T08:03:16.230215+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -6354,7 +6354,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T08:33:17.527971+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -6417,7 +6417,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T09:03:16.999822+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -6447,7 +6447,7 @@
       "timestamp": "2026-11-30T09:33:19.476370+00:00",
       "mejor_ratio": 769.23,
       "mejor_valor": 10000,
-      "mejor_precio_eur": 13.0
+      "mejor_precio_eur": 13
     },
     {
       "moneda": "COP",
@@ -6543,7 +6543,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T10:03:15.806453+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -6606,7 +6606,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T10:33:17.915086+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -6669,7 +6669,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T11:03:15.805803+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -6732,7 +6732,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T11:33:16.361631+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -6795,7 +6795,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T12:03:16.418323+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -6858,7 +6858,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T12:33:14.987207+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -6921,7 +6921,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T13:03:17.655683+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -6984,7 +6984,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T13:33:18.423403+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -7047,7 +7047,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T14:03:18.408737+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -7110,7 +7110,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T14:33:19.298849+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -7173,7 +7173,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T15:03:16.321237+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -7236,7 +7236,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T15:33:19.628585+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -7299,7 +7299,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T16:03:17.557230+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -7362,7 +7362,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T16:33:16.002231+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -7425,7 +7425,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T17:03:18.024571+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -7488,7 +7488,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T17:33:24.632753+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -7551,7 +7551,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T18:03:15.944530+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -7614,7 +7614,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T18:33:14.504941+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -7677,7 +7677,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T19:03:18.929588+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -7740,7 +7740,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T19:33:15.013741+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -7803,7 +7803,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T20:03:26.448459+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -7866,7 +7866,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T20:09:30.340837+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -7929,7 +7929,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T20:33:18.291244+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -7992,7 +7992,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T21:03:18.844849+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -8055,7 +8055,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T21:33:27.382874+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -8118,7 +8118,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T22:03:14.864709+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -8181,7 +8181,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T22:33:16.415903+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -8244,7 +8244,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T23:03:15.689903+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -8307,7 +8307,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-11-30T23:33:17.987063+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -8370,7 +8370,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T00:03:17.973874+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -8433,7 +8433,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T00:33:15.205674+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -8496,7 +8496,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T01:03:16.406057+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -8533,7 +8533,7 @@
       "timestamp": "2026-12-01T01:33:17.459010+00:00",
       "mejor_ratio": 3703.7,
       "mejor_valor": 100000,
-      "mejor_precio_eur": 27.0
+      "mejor_precio_eur": 27
     },
     {
       "moneda": "ZAR",
@@ -8559,7 +8559,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T01:33:17.459010+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -8596,7 +8596,7 @@
       "timestamp": "2026-12-01T02:03:19.419785+00:00",
       "mejor_ratio": 3703.7,
       "mejor_valor": 100000,
-      "mejor_precio_eur": 27.0
+      "mejor_precio_eur": 27
     },
     {
       "moneda": "ZAR",
@@ -8622,7 +8622,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T02:03:19.419785+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -8659,7 +8659,7 @@
       "timestamp": "2026-12-01T02:33:18.139388+00:00",
       "mejor_ratio": 3703.7,
       "mejor_valor": 100000,
-      "mejor_precio_eur": 27.0
+      "mejor_precio_eur": 27
     },
     {
       "moneda": "ZAR",
@@ -8685,7 +8685,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T02:33:18.139388+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -8722,7 +8722,7 @@
       "timestamp": "2026-12-01T03:03:17.394984+00:00",
       "mejor_ratio": 3703.7,
       "mejor_valor": 100000,
-      "mejor_precio_eur": 27.0
+      "mejor_precio_eur": 27
     },
     {
       "moneda": "ZAR",
@@ -8748,7 +8748,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T03:03:17.394984+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -8785,7 +8785,7 @@
       "timestamp": "2026-12-01T03:33:15.574403+00:00",
       "mejor_ratio": 3703.7,
       "mejor_valor": 100000,
-      "mejor_precio_eur": 27.0
+      "mejor_precio_eur": 27
     },
     {
       "moneda": "ZAR",
@@ -8811,7 +8811,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T03:33:15.574403+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -8874,7 +8874,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T04:03:17.148636+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -8937,7 +8937,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T04:33:15.894467+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -9000,7 +9000,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T05:03:26.702023+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -9063,7 +9063,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T05:33:16.412665+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -9126,7 +9126,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T06:03:15.633847+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -9189,7 +9189,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T06:33:15.795686+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -9252,7 +9252,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T07:03:15.914280+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -9315,7 +9315,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T07:33:16.383596+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -9378,7 +9378,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T08:03:27.737333+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -9441,7 +9441,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T08:33:16.125945+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -9504,7 +9504,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T09:03:18.086711+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -9567,7 +9567,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T09:33:16.465572+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -9630,7 +9630,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T10:03:19.717271+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -9693,7 +9693,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T10:33:15.709900+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -9756,7 +9756,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T11:03:17.124134+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -9819,7 +9819,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T11:33:21.033316+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -9882,7 +9882,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T12:03:15.412980+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -9945,7 +9945,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T12:33:18.274675+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -10008,7 +10008,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T13:03:17.768807+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -10071,7 +10071,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T13:33:20.628516+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -10134,7 +10134,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T14:03:16.093657+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -10197,7 +10197,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T14:33:28.466930+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -10260,7 +10260,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T15:03:16.281954+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -10323,7 +10323,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T15:33:16.108451+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -10386,7 +10386,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T16:03:16.965415+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -10449,7 +10449,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T16:33:16.377404+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -10512,7 +10512,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T17:03:16.402876+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -10575,7 +10575,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T17:33:16.571455+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -10638,7 +10638,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T18:03:17.422848+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -10701,7 +10701,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T18:33:18.298790+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -10764,7 +10764,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T19:03:20.086805+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -10827,7 +10827,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T19:33:19.116723+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -10890,7 +10890,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T20:03:20.771819+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -10953,7 +10953,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T20:33:16.264135+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -11016,7 +11016,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T21:03:19.034807+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -11079,7 +11079,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T21:33:17.206985+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -11142,7 +11142,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T22:03:17.017181+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -11205,7 +11205,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T22:33:16.993788+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -11268,7 +11268,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T23:03:17.387025+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -11331,7 +11331,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-01T23:33:15.773592+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -11394,7 +11394,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T00:03:17.665906+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -11457,7 +11457,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T00:33:13.978205+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -11520,7 +11520,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T01:03:16.250533+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -11583,7 +11583,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T01:33:17.594945+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -11646,7 +11646,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T02:03:15.533880+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -11690,7 +11690,7 @@
       "timestamp": "2026-12-02T02:33:18.685492+00:00",
       "mejor_ratio": 19.23,
       "mejor_valor": 250,
-      "mejor_precio_eur": 13.0
+      "mejor_precio_eur": 13
     },
     {
       "moneda": "SAR",
@@ -11709,7 +11709,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T02:33:18.685492+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -11772,7 +11772,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T03:03:17.475899+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -11835,7 +11835,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T03:33:16.480851+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -11898,7 +11898,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T04:03:17.664810+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -11961,7 +11961,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T04:19:32.823266+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -11991,7 +11991,7 @@
       "timestamp": "2026-12-02T04:33:16.189784+00:00",
       "mejor_ratio": 769.23,
       "mejor_valor": 10000,
-      "mejor_precio_eur": 13.0
+      "mejor_precio_eur": 13
     },
     {
       "moneda": "COP",
@@ -12087,7 +12087,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T05:03:17.490126+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -12150,7 +12150,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T05:33:17.645613+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -12213,7 +12213,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T06:03:17.150149+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -12276,7 +12276,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T06:33:16.434656+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -12339,7 +12339,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T07:03:20.815228+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -12402,7 +12402,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T07:33:16.693271+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -12439,7 +12439,7 @@
       "timestamp": "2026-12-02T08:03:15.882033+00:00",
       "mejor_ratio": 3703.7,
       "mejor_valor": 100000,
-      "mejor_precio_eur": 27.0
+      "mejor_precio_eur": 27
     },
     {
       "moneda": "ZAR",
@@ -12465,7 +12465,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T08:03:15.882033+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -12502,7 +12502,7 @@
       "timestamp": "2026-12-02T08:33:18.909871+00:00",
       "mejor_ratio": 3703.7,
       "mejor_valor": 100000,
-      "mejor_precio_eur": 27.0
+      "mejor_precio_eur": 27
     },
     {
       "moneda": "ZAR",
@@ -12528,7 +12528,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T08:33:18.909871+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -12565,7 +12565,7 @@
       "timestamp": "2026-12-02T09:03:16.799163+00:00",
       "mejor_ratio": 3703.7,
       "mejor_valor": 100000,
-      "mejor_precio_eur": 27.0
+      "mejor_precio_eur": 27
     },
     {
       "moneda": "ZAR",
@@ -12591,7 +12591,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T09:03:16.799163+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -12628,7 +12628,7 @@
       "timestamp": "2026-12-02T09:33:15.938350+00:00",
       "mejor_ratio": 3703.7,
       "mejor_valor": 100000,
-      "mejor_precio_eur": 27.0
+      "mejor_precio_eur": 27
     },
     {
       "moneda": "ZAR",
@@ -12654,7 +12654,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T09:33:15.938350+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -12717,7 +12717,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T10:03:17.526355+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -12780,7 +12780,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T10:33:23.745565+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -12843,7 +12843,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T11:03:19.455976+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -12906,7 +12906,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T11:33:16.514888+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -12969,7 +12969,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T12:03:17.847793+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -13032,7 +13032,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T12:33:16.119815+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -13095,7 +13095,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T13:03:16.884193+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -13158,7 +13158,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T13:33:18.272408+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -13221,7 +13221,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T14:03:16.385711+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -13284,7 +13284,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T14:33:20.755377+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -13347,7 +13347,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T15:03:18.036947+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -13410,7 +13410,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T15:33:17.558267+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -13473,7 +13473,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T16:03:17.469477+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -13536,7 +13536,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T16:33:18.644884+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -13599,7 +13599,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T17:03:17.243159+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -13662,7 +13662,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T17:33:17.915807+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -13725,7 +13725,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T18:03:19.632881+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -13788,7 +13788,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T18:33:19.642175+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -13851,7 +13851,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T19:03:18.410414+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -13914,7 +13914,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T19:33:17.666822+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -13977,7 +13977,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T20:03:18.434318+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -14040,7 +14040,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T20:33:15.993195+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -14103,7 +14103,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T21:03:17.647264+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -14166,7 +14166,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T21:33:17.902364+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -14229,7 +14229,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T22:03:17.570336+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -14292,7 +14292,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T22:33:25.641188+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -14355,7 +14355,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T23:03:25.333982+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -14418,7 +14418,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-02T23:33:21.582159+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -14481,7 +14481,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T00:03:18.979124+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -14544,7 +14544,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T00:33:15.798451+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -14607,7 +14607,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T01:03:15.549434+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -14670,7 +14670,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T01:33:16.847949+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -14733,7 +14733,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T02:03:15.518827+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -14796,7 +14796,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T02:33:16.857864+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -14859,7 +14859,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T03:03:14.596155+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -14922,7 +14922,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T03:33:23.435476+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -14985,7 +14985,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T04:03:15.244125+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -15048,7 +15048,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T04:33:18.861760+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -15111,7 +15111,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T05:03:28.215071+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -15174,7 +15174,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T05:33:15.616788+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -15237,7 +15237,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T06:03:21.205875+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -15300,7 +15300,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T06:33:31.461277+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -15363,7 +15363,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T07:03:17.250048+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -15426,7 +15426,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T07:33:23.160791+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -15489,7 +15489,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T08:03:15.392331+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -15552,7 +15552,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T08:33:16.188491+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -15615,7 +15615,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T08:56:43.995075+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -15678,7 +15678,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T09:03:21.955405+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -15741,7 +15741,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T09:33:14.861414+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -15804,7 +15804,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T10:03:17.034699+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -15867,7 +15867,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T10:33:19.871217+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -15930,7 +15930,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T11:03:16.572792+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -15993,7 +15993,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T11:33:17.038776+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -16056,7 +16056,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T12:03:23.678469+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -16119,7 +16119,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T12:33:17.030215+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -16182,7 +16182,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T13:03:16.364674+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -16245,7 +16245,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T13:33:20.764118+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -16308,7 +16308,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T14:03:15.672793+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -16371,7 +16371,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T14:33:18.369338+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -16434,7 +16434,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T15:03:17.322318+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -16497,7 +16497,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T15:33:25.439041+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -16560,7 +16560,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T16:03:18.879457+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -16623,7 +16623,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T16:33:17.316580+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -16686,7 +16686,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T17:03:16.411553+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -16749,7 +16749,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T17:33:19.891006+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -16812,7 +16812,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T18:03:18.169890+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -16875,7 +16875,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T18:33:19.901180+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -16938,7 +16938,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T19:03:16.629048+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -17001,7 +17001,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T19:33:26.578784+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -17064,7 +17064,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T20:03:18.327602+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -17127,7 +17127,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T20:33:18.234668+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -17190,7 +17190,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T21:03:17.284987+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -17253,7 +17253,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T21:33:31.369496+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -17316,7 +17316,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T22:03:23.401451+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -17379,7 +17379,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T22:33:20.712613+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -17442,7 +17442,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T23:03:15.354424+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -17505,7 +17505,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-03T23:33:16.928556+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -17568,7 +17568,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T00:03:17.373893+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -17631,7 +17631,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T00:33:30.976612+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -17694,7 +17694,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T01:03:42.610838+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -17757,7 +17757,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T01:33:19.249717+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -17820,7 +17820,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T02:03:28.486475+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -17883,7 +17883,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T02:33:26.895087+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -17946,7 +17946,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T03:03:16.468331+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -18009,7 +18009,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T03:33:16.320840+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -18072,7 +18072,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T04:03:16.852242+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -18135,7 +18135,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T04:33:17.679261+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -18198,7 +18198,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T05:03:17.805159+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -18261,7 +18261,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T05:33:15.511642+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -18324,7 +18324,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T06:03:18.188581+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -18387,7 +18387,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T06:33:14.930014+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -18450,7 +18450,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T07:03:15.885997+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -18513,7 +18513,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T07:33:16.060453+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -18576,7 +18576,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T08:03:20.663808+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -18639,7 +18639,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T08:33:16.483277+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -18702,7 +18702,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T09:03:16.483969+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -18765,7 +18765,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T09:33:16.397675+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -18828,7 +18828,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T09:54:44.401877+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -18891,7 +18891,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T10:03:15.695719+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -18954,7 +18954,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T10:33:16.379360+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -19017,7 +19017,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T11:03:19.936540+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -19080,7 +19080,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T11:33:16.268664+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -19143,7 +19143,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T12:03:17.915711+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -19206,7 +19206,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T12:33:17.329554+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -19269,7 +19269,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T13:03:16.834413+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -19332,7 +19332,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T13:33:26.410546+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -19395,7 +19395,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T14:03:15.664380+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -19458,7 +19458,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T14:33:16.710130+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -19514,7 +19514,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T15:03:19.685009+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -19570,7 +19570,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T15:33:15.999631+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -19626,7 +19626,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T16:03:16.035308+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -19682,7 +19682,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T16:33:29.824146+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -19738,7 +19738,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T17:03:27.438788+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -19794,7 +19794,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T17:33:25.842524+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -19850,7 +19850,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T18:03:15.721472+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -19906,7 +19906,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T18:33:23.464180+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -19962,7 +19962,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T19:03:15.660939+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -20018,7 +20018,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T19:33:17.596996+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -20074,7 +20074,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T20:03:15.639760+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -20130,7 +20130,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T20:33:15.305178+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -20186,7 +20186,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T21:03:15.571633+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -20242,7 +20242,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T21:33:21.512919+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -20298,7 +20298,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T22:03:24.211140+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -20354,7 +20354,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T22:33:15.067598+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -20410,7 +20410,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T23:03:17.301356+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -20466,7 +20466,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-04T23:33:20.401961+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -20522,7 +20522,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T00:03:16.499784+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -20578,7 +20578,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T00:33:15.779953+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -20634,7 +20634,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T01:03:18.445410+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -20690,7 +20690,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T01:33:17.901294+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -20746,7 +20746,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T01:44:57.039900+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -20802,7 +20802,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T02:03:15.573991+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -20858,7 +20858,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T02:33:14.409940+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -20914,7 +20914,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T03:03:15.227867+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -20970,7 +20970,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T03:33:16.902693+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -21026,7 +21026,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T04:03:17.379916+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -21082,7 +21082,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T04:33:16.455891+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -21138,7 +21138,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T05:03:15.780065+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -21194,7 +21194,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T05:33:17.395820+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -21250,7 +21250,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T06:03:15.497336+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -21306,7 +21306,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T06:33:17.344142+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -21362,7 +21362,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T07:03:14.576752+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -21418,7 +21418,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T07:33:14.825680+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -21474,7 +21474,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T08:03:15.961264+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -21530,7 +21530,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T08:33:21.667695+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -21586,7 +21586,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T09:03:15.263459+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -21642,7 +21642,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T09:33:17.089103+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -21698,7 +21698,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T10:03:16.542063+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -21754,7 +21754,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T10:33:17.164500+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -21810,7 +21810,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T11:03:15.098333+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -21866,7 +21866,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T11:33:15.294945+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -21922,7 +21922,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T12:03:17.886947+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -21978,7 +21978,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T12:33:16.975882+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -22034,7 +22034,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T13:03:17.813503+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -22090,7 +22090,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T13:33:14.967172+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -22146,7 +22146,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T14:03:15.535605+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -22202,7 +22202,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T14:33:17.065866+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -22258,7 +22258,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T15:03:17.045621+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -22314,7 +22314,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T15:33:16.876285+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -22370,7 +22370,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T16:03:15.430354+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -22426,7 +22426,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T16:18:00.024888+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -22482,7 +22482,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T16:33:14.953013+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -22538,7 +22538,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T17:03:16.985082+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -22594,7 +22594,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T17:33:15.727295+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -22650,7 +22650,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T18:03:15.671867+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -22706,7 +22706,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T18:33:15.521457+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -22762,7 +22762,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T18:59:42.872228+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -22818,7 +22818,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T19:03:16.802961+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -22874,7 +22874,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T19:33:15.466039+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -22930,7 +22930,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T20:03:17.612239+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -22986,7 +22986,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T20:33:16.233569+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -23042,7 +23042,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T21:03:17.190758+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -23098,7 +23098,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T21:33:15.538741+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -23154,7 +23154,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T22:03:15.658445+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -23210,7 +23210,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T22:33:14.622839+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -23266,7 +23266,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T23:03:16.070153+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -23322,7 +23322,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-05T23:33:16.696488+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -23378,7 +23378,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T00:03:16.317413+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -23434,7 +23434,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T00:33:16.217609+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -23490,7 +23490,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T00:55:26.582649+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -23546,7 +23546,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T01:03:14.709146+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -23602,7 +23602,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T01:33:14.705605+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -23658,7 +23658,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T02:03:14.412074+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -23714,7 +23714,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T02:33:23.675711+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -23770,7 +23770,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T03:03:16.422214+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -23826,7 +23826,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T03:33:14.734129+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -23882,7 +23882,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T04:03:18.839462+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -23938,7 +23938,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T04:33:19.155740+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -23994,7 +23994,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T05:03:27.571755+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -24050,7 +24050,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T05:33:23.153624+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -24106,7 +24106,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T06:03:15.915152+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -24162,7 +24162,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T06:33:15.119546+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -24218,7 +24218,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T07:03:15.877497+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -24274,7 +24274,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T07:33:17.344104+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -24330,7 +24330,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T08:03:17.097128+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -24386,7 +24386,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T08:33:15.110032+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -24442,7 +24442,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T09:03:25.309924+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -24498,7 +24498,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T09:33:17.109705+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -24554,7 +24554,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T10:03:18.460073+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -24610,7 +24610,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T10:33:23.794003+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -24666,7 +24666,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T11:03:14.943375+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -24722,7 +24722,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T11:33:20.761148+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -24778,7 +24778,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T12:03:17.892557+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -24834,7 +24834,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T12:33:16.397551+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -24890,7 +24890,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T13:03:16.182271+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -24946,7 +24946,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T13:33:15.501079+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -25002,7 +25002,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T14:03:15.349118+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -25058,7 +25058,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T14:33:17.679171+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -25114,7 +25114,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T15:03:21.403981+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -25170,7 +25170,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T15:33:15.366825+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -25226,7 +25226,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T16:03:15.843643+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -25282,7 +25282,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T16:18:46.166757+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -25338,7 +25338,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T16:33:15.266815+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -25394,7 +25394,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T17:03:15.447131+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -25450,7 +25450,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T17:33:15.196661+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -25506,7 +25506,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T18:03:15.729984+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -25562,7 +25562,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T18:33:15.479432+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -25618,7 +25618,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T19:03:18.138794+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.67
     },
@@ -25674,7 +25674,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T19:33:15.946880+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -25730,7 +25730,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T20:03:16.886386+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -25786,7 +25786,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T20:33:15.743007+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -25842,7 +25842,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T21:03:18.608820+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -25898,7 +25898,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T21:33:15.897095+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -25954,7 +25954,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T22:03:16.040774+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -26010,7 +26010,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T22:33:19.260168+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -26066,7 +26066,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T23:03:20.809512+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -26122,7 +26122,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-06T23:33:21.866389+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -26178,7 +26178,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-07T00:03:20.902305+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -26234,7 +26234,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-07T00:33:17.653674+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -26290,7 +26290,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-07T01:03:25.821422+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -26346,7 +26346,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-07T01:09:00.986125+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -26402,7 +26402,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-07T01:33:24.051370+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -26458,7 +26458,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-07T02:03:24.277339+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -26514,7 +26514,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-07T02:33:18.179283+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -26570,7 +26570,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-07T03:03:16.020724+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -26626,7 +26626,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-07T03:33:16.072539+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -26682,7 +26682,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-07T04:03:17.062834+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -26738,7 +26738,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-07T04:33:16.639193+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -26794,7 +26794,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-07T05:03:16.435080+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -26850,7 +26850,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-07T05:33:17.079857+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -26906,7 +26906,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-07T06:03:15.053131+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -26962,7 +26962,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-07T06:33:13.972151+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -27018,7 +27018,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-07T07:03:15.888515+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -27074,7 +27074,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-07T07:33:15.164903+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -27130,7 +27130,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-07T08:03:17.552561+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -27186,7 +27186,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-07T08:33:20.271032+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -27242,7 +27242,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-07T09:03:23.734917+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -27298,7 +27298,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-07T09:33:14.292833+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -27354,7 +27354,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-07T10:03:16.098235+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -27410,7 +27410,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-07T10:33:16.423751+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -27466,7 +27466,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-07T11:03:17.304765+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -27522,7 +27522,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-07T11:33:17.433816+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -27578,7 +27578,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-07T12:03:17.237160+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -27634,7 +27634,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-07T12:33:15.692669+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -27690,7 +27690,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-07T13:03:19.141169+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -27980,5 +27980,6 @@
       "10000": 59.15
     }
   },
-  "ultima_actualizacion": "2026-12-07T13:34:15.473030+00:00"
+  "ultima_actualizacion": "2026-12-07T13:34:15.473030+00:00",
+  "vigilante_alertado": true
 }
