@@ -27746,7 +27746,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-07T14:03:17.451664+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -27802,7 +27802,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-07T14:33:17.070458+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -27858,7 +27858,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-07T15:03:19.138804+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -27914,7 +27914,7 @@
     {
       "moneda": "HKD",
       "timestamp": "2026-12-07T15:33:16.015251+00:00",
-      "mejor_ratio": 9.0,
+      "mejor_ratio": 9,
       "mejor_valor": 150,
       "mejor_precio_eur": 16.66
     },
@@ -28206,5 +28206,5 @@
     }
   },
   "ultima_actualizacion": "2026-12-07T15:34:11.693523+00:00",
-  "vigilante_alertado": true
+  "vigilante_alertado": false
 }
