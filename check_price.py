@@ -4,7 +4,7 @@
 # ╚══════════════════════════════════════════════════════════════════════════════╝
 
 # ─── SHA (ACTUALIZAR SI LA API FALLA) ────────────────────────────────────────
-SHA = "f378e16cb82bf94bee272fbe1a2b20862954141aeeff22d8e10821ce1c7fd0c6_5b2d8163844b78c59d8e13de0b60a700845d062b1f544b00bc68308875e7e71a8a9a0a390996f979b671343368c6a5ea851aeb0747e8367f1c446e9ba567bd00"
+SHA = "8fd97a6d2641e0005bfdc37da4eb437f53ff00cfaefb3720a6515358633f9d62_7919258b69f283ad418d5c8481719850230a35208369ff072c78fa9b2fab9dc942bcd340c5fd347322076b2932cc7731664d5ccfa836b744013480079fef4f03"
 
 # ─── MÁRGENES DINÁMICOS EXIGENTES (PORCENTAJES VS MERCADO) ────────────────────
 # > 1.00 significa Arbitraje (ganas dinero frente al cambio oficial del banco).
