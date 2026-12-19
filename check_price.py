@@ -2,11 +2,33 @@
 # ║  ENEBA PRICE TRACKER (MÁRGENES DINÁMICOS PORCENTUALES Y ANTI-SPAM)          ║
 # ║  Trackea ratios de tarjetas Xbox en Eneba y avisa por Telegram                ║
 # ╚══════════════════════════════════════════════════════════════════════════════╝
+#
+# CAMBIOS (dic 2026):
+#  - Estado: lectura en "raw" (sin el límite de 1 MB), JSON compacto, historial de
+#    HISTORIAL_DIAS días y recorte tras fusionar. Si no se puede leer estado.json,
+#    la ejecución se cancela y NO se guarda nada (antes empezaba de cero y lo pisaba).
+#  - Avisos falsos: antes de avisar se lee el precio de la web pública de la tarjeta y
+#    se recalcula el ratio con él. Fantasmas -> aviso silencioso "👻"; web ilegible ->
+#    aviso marcado "SIN CONFIRMAR".
+#  - abTests vacío (ABTESTS = []).
 
 # ─── SHA (ACTUALIZAR SI LA API FALLA) ────────────────────────────────────────
 SHA = "8fd97a6d2641e0005bfdc37da4eb437f53ff00cfaefb3720a6515358633f9d62_7919258b69f283ad418d5c8481719850230a35208369ff072c78fa9b2fab9dc942bcd340c5fd347322076b2932cc7731664d5ccfa836b744013480079fef4f03"
 
-# ─── MÁRGENES DINÁMICOS EXIGENTES (PORCENTAJES VS MERCADO) ────────────────────
+# ─── AJUSTES NUEVOS ───────────────────────────────────────────────────────────
+# Pruebas A/B que se envían a Eneba. Vacío = petición "limpia" (en el bot del PC,
+# con esto desaparecieron los saltos de precios fantasma).
+ABTESTS = []
+
+# Días de historial que se guardan en estado.json. Lo anterior se descarta.
+HISTORIAL_DIAS = 30
+
+# Antes de avisar, el bot mira el precio de la página pública de la tarjeta y
+# recalcula el ratio con ESE precio. Se avisa solo si sigue cumpliendo el objetivo
+# (con esta pequeña tolerancia para redondeos de céntimos).
+TOLERANCIA_WEB = 0.995
+
+# ─── MÁRGENES DINÁMICOS EXIGENTES (PORCENTAJES VS MERCADO) ──────────────────── ────────────────────
 # > 1.00 significa Arbitraje (ganas dinero frente al cambio oficial del banco).
 # Filtro avanzado para evitar alertas con precios normales de mercado.
 MARGENES_OBJETIVO = {
@@ -147,8 +169,9 @@ import base64
 import requests
 import random
 import yaml
+import re
+import sys
 from datetime import datetime, timezone, timedelta
-from collections import defaultdict
 
 # ─── SESIÓN PERSISTENTE (MEJORA ANTI-BAN) ─────────────────────────────────────
 session = requests.Session()
@@ -263,15 +286,21 @@ def safe_put(url, **kwargs):
     return None
 
 # ─── FUNCIONES ORIGINALES DE TELEGRAM, API Y GITHUB ───────────────────────────
-def send_telegram(msg):
+def send_telegram(msg, silencioso=False):
+    """Envía un mensaje. silencioso=True -> sin sonido. Devuelve True si Telegram lo aceptó."""
     try:
-        safe_get(
+        params = {"chat_id": CHAT_ID, "text": msg, "parse_mode": "HTML"}
+        if silencioso:
+            params["disable_notification"] = "true"
+        r = safe_get(
             f"https://api.telegram.org/bot{TOKEN}/sendMessage",
-            params={"chat_id": CHAT_ID, "text": msg, "parse_mode": "HTML"},
+            params=params,
             timeout=10
         )
+        return bool(r is not None and r.status_code == 200)
     except Exception as e:
         print(f"Error enviando Telegram: {e}")
+        return False
 
 def send_telegram_file(filename, content, caption=""):
     # Punto 6: Usar reintentos para envío de archivos a Telegram
@@ -318,7 +347,7 @@ def get_price(slug, estado):
             "slug": slug,
             "language": "es_ES",
             "version": 3,
-            "abTests": ["CFD755"],
+            "abTests": ABTESTS,
             "packContext": {"country": "ES", "region": "spain", "language": "es_ES"}
         },
         "extensions": {
@@ -388,45 +417,84 @@ def get_price(slug, estado):
             print(f"Error de red en {slug}: {e}")
             return None, "api_error"
 
-def cargar_estado():
-    try:
-        r = safe_get(
-            f"https://api.github.com/repos/{GITHUB_REPO}/contents/{GITHUB_FILE}",
-            headers=GITHUB_HEADERS,
-            timeout=10
-        )
-        if r and r.status_code == 200:
-            contenido = base64.b64decode(r.json()["content"]).decode("utf-8")
-            return json.loads(contenido)
-    except Exception as e:
-        print(f"Error cargando estado: {e}")
-    return {"monedas": {}, "historial": [], "resumenes": {}, "stock": {}, "sha_error_alertado": False, "ultimos_tipos_cambio": {}}
+URL_ESTADO = f"https://api.github.com/repos/{GITHUB_REPO}/contents/{GITHUB_FILE}"
+# Con este Accept GitHub devuelve el archivo tal cual (sin el límite de 1 MB de la API normal).
+GITHUB_HEADERS_RAW = {**GITHUB_HEADERS, "Accept": "application/vnd.github.raw+json"}
 
-def guardar_estado(estado):
-    # Punto 1: Fusión inteligente con reintentos ante 409 Conflict (condición de carrera)
-    # En cada intento se lee el estado remoto actual, se fusiona con el local y se reintenta.
+def estado_vacio():
+    return {"monedas": {}, "historial": [], "resumenes": {}, "stock": {},
+            "sha_error_alertado": False, "ultimos_tipos_cambio": {}}
+
+def normalizar_estado(estado):
+    for clave, defecto in estado_vacio().items():
+        estado.setdefault(clave, defecto)
+    return estado
+
+def leer_estado_remoto():
+    """
+    Lee estado.json de GitHub. Devuelve (resultado, datos, sha):
+      "ok"        -> archivo leído (datos = dict, sha = sha actual)
+      "no_existe" -> el archivo no existe todavía (404): empezar de cero es legítimo
+      "error"     -> no se ha podido leer: NO se debe empezar de cero ni sobrescribir
+    """
     for intento in range(3):
         try:
-            # 1. Leer estado remoto actual y obtener su sha
-            r = safe_get(
-                f"https://api.github.com/repos/{GITHUB_REPO}/contents/{GITHUB_FILE}",
-                headers=GITHUB_HEADERS,
-                timeout=10
-            )
-            sha = None
-            remoto = {}
-            if r and r.status_code == 200:
-                sha = r.json()["sha"]
-                remoto = json.loads(base64.b64decode(r.json()["content"]).decode("utf-8"))
+            meta = safe_get(URL_ESTADO, headers=GITHUB_HEADERS, timeout=15)
+            if meta is None:
+                raise RuntimeError("sin respuesta de GitHub")
+            if meta.status_code == 404:
+                return "no_existe", None, None
+            if meta.status_code != 200:
+                raise RuntimeError(f"GitHub devolvió {meta.status_code}")
+            sha = meta.json().get("sha")
+
+            raw = safe_get(URL_ESTADO, headers=GITHUB_HEADERS_RAW, timeout=30)
+            if raw is None or raw.status_code != 200:
+                raise RuntimeError(f"lectura raw fallida ({raw.status_code if raw is not None else 'sin respuesta'})")
+            datos = json.loads(raw.content.decode("utf-8"))
+            if not isinstance(datos, dict):
+                raise ValueError("estado.json no es un objeto JSON")
+            return "ok", datos, sha
+        except Exception as e:
+            print(f"⚠️ Error leyendo estado (intento {intento+1}/3): {e}")
+            time.sleep(3 * (intento + 1))
+    return "error", None, None
+
+def cargar_estado():
+    """Devuelve (estado, fallo). Si fallo=True, estado es None y no hay que tocar nada."""
+    resultado, datos, _ = leer_estado_remoto()
+    if resultado == "error":
+        return None, True
+    if resultado == "no_existe":
+        return estado_vacio(), False
+    return normalizar_estado(datos), False
+
+def recortar_historial(estado, ahora):
+    """Deja solo los últimos HISTORIAL_DIAS días. Lo anterior se descarta."""
+    limite = (ahora - timedelta(days=HISTORIAL_DIAS)).isoformat()
+    estado["historial"] = [h for h in estado.get("historial", []) if h.get("timestamp", "") >= limite]
+
+def guardar_estado(estado, ahora=None):
+    ahora = ahora or datetime.now(timezone.utc)
+    # Fusión con reintentos ante 409 Conflict (condición de carrera):
+    # en cada intento se lee el estado remoto actual, se fusiona con el local y se guarda.
+    for intento in range(3):
+        try:
+            resultado, remoto, sha = leer_estado_remoto()
+            if resultado == "error":
+                # No se ha podido leer lo que hay en GitHub: no se guarda nada para no pisarlo.
+                print("❌ No he podido leer el estado remoto; no guardo nada para no sobrescribirlo.")
+                return False
+            remoto = remoto or {}
 
             # 🛑 ABORTO DE SEGURIDAD: El historial se ha vaciado a 0 inesperadamente
             historial_viejo = len(remoto.get("historial", []))
             historial_nuevo = len(estado.get("historial", []))
             if historial_viejo > 0 and historial_nuevo == 0:
                 print("🛑 ABORTO DE SEGURIDAD: El historial se ha vaciado a 0 inesperadamente.")
-                return
+                return False
 
-            # 2. Fusionar si existe estado remoto (previene pérdida de datos en conflictos)
+            # Fusionar si existe estado remoto (previene pérdida de datos en conflictos)
             if remoto:
                 # --- Historial: unión sin duplicados por (moneda, timestamp) ---
                 claves_locales = {(e["moneda"], e["timestamp"]) for e in estado.get("historial", [])}
@@ -445,46 +513,43 @@ def guardar_estado(estado):
                             estado["stock"][slug] = info_rem
 
                 # --- monedas, resumenes, sha_error_alertado, ultimos_tipos_cambio ---
-                # Se mantiene el estado local (lo que esta ejecución ha calculado)
-                # porque representa la información más reciente.
+                # Se mantiene el estado local (lo que esta ejecución ha calculado).
 
-            # 3. Preparar y enviar el estado fusionado
+            # El recorte va DESPUÉS de fusionar: si no, la fusión volvería a meter
+            # lo antiguo que aún está en el archivo remoto y nunca se reduciría.
+            recortar_historial(estado, ahora)
+
             # Timestamp de última actualización, usado por /status en el bot de Telegram
             estado["ultima_actualizacion"] = datetime.now(timezone.utc).isoformat()
-            contenido = json.dumps(estado, indent=2).encode("utf-8")
-            contenido_b64 = base64.b64encode(contenido).decode("utf-8")
+            # Sin sangrías ni espacios: el archivo pesa bastante menos.
+            contenido = json.dumps(estado, separators=(",", ":")).encode("utf-8")
 
             body = {
                 "message": "Actualizar estado",
-                "content": contenido_b64,
+                "content": base64.b64encode(contenido).decode("utf-8"),
             }
             if sha:
                 body["sha"] = sha
 
-            res_put = safe_put(
-                f"https://api.github.com/repos/{GITHUB_REPO}/contents/{GITHUB_FILE}",
-                headers=GITHUB_HEADERS,
-                json=body,
-                timeout=10
-            )
+            res_put = safe_put(URL_ESTADO, headers=GITHUB_HEADERS, json=body, timeout=30)
 
-            # 4. Evaluar respuesta
-            if res_put and res_put.status_code in (200, 201):
-                print("Estado guardado en GitHub ✅")
-                return
-            elif res_put and res_put.status_code == 409:
+            if res_put is not None and res_put.status_code in (200, 201):
+                print(f"Estado guardado en GitHub ✅ ({len(contenido)/1024:.0f} KB, {len(estado['historial'])} entradas de historial)")
+                return True
+            elif res_put is not None and res_put.status_code == 409:
                 print(f"⚠️ Conflicto 409 (intento {intento+1}/3), recargando y fusionando...")
                 time.sleep(1)
                 continue
             else:
-                print(f"❌ Error inesperado al guardar: {res_put.status_code if res_put else 'sin respuesta'}")
-                return
+                print(f"❌ Error inesperado al guardar: {res_put.status_code if res_put is not None else 'sin respuesta'}")
+                return False
 
         except Exception as e:
             print(f"Error guardando estado: {e}")
-            return
+            return False
 
     print("❌ No se pudo guardar el estado tras 3 intentos por conflictos.")
+    return False
 
 def debe_comprobar_slug(slug, estado, ahora):
     info = estado.get("stock", {}).get(slug)
@@ -546,6 +611,110 @@ def get_ratios_moneda(config, estado, ahora):
         # JITTER: Pausa aleatoria para evitar detección de bot (valor reducido)
         time.sleep(random.uniform(0.3, 0.7))
     return resultados
+
+# ─── CONFIRMACIÓN CONTRA LA WEB PÚBLICA (ANTI-FANTASMA) ───────────────────────
+def _recoger_precios_json(obj, salida):
+    """Recorre un árbol JSON y añade a 'salida' todos los valores 'price' numéricos."""
+    if isinstance(obj, dict):
+        p = obj.get("price")
+        if p is not None:
+            try:
+                salida.append(float(str(p).replace(",", ".")))
+            except ValueError:
+                pass
+        for v in obj.values():
+            _recoger_precios_json(v, salida)
+    elif isinstance(obj, list):
+        for v in obj:
+            _recoger_precios_json(v, salida)
+
+def precio_web(slug):
+    """Precio en euros que enseña la página pública de la tarjeta. None si no se puede leer."""
+    cabeceras = {
+        "User-Agent": HEADERS["User-Agent"],
+        "Accept": "text/html,application/xhtml+xml",
+        "Accept-Language": "es-ES,es;q=0.9,en;q=0.8",
+    }
+    html = None
+    for url in (f"https://www.eneba.com/es/{slug}", f"https://www.eneba.com/{slug}"):
+        for intento in range(2):
+            try:
+                r = requests.get(url, headers=cabeceras, timeout=15)
+                if r.status_code == 200 and r.text:
+                    html = r.text
+                    break
+            except Exception as e:
+                print(f"  ⚠️ Error leyendo la web ({url}): {e}")
+            time.sleep(1.5)
+        if html:
+            break
+    if not html:
+        return None
+
+    precios = []
+    for m in re.finditer(r'<script[^>]*type="application/ld\+json"[^>]*>(.+?)</script>', html, re.DOTALL):
+        try:
+            data = json.loads(m.group(1))
+        except Exception:
+            continue
+        _recoger_precios_json(data, precios)
+    precios = [p for p in precios if p > 0]
+    if not precios:
+        return None
+
+    # Precio más repetido (el principal); en empate, el más barato.
+    centimos = [round(p * 100) for p in precios]
+    conteo = {}
+    for c in centimos:
+        conteo[c] = conteo.get(c, 0) + 1
+    maximo = max(conteo.values())
+    return min(c for c, n in conteo.items() if n == maximo) / 100
+
+def confirmar_en_web(moneda, config, candidatas, umbral_compra, estado_moneda):
+    """
+    Comprueba en la web pública las tarjetas candidatas a aviso y recalcula su ratio
+    con el precio de la web. Devuelve (alertables, descartadas):
+      alertables  -> lista de {valor, precio_eur, ratio, confirmado}
+                     (confirmado=False si no se pudo leer la web: se avisa "SIN CONFIRMAR")
+      descartadas -> lista de {valor, precio_api, precio_web} (la web no cumple el objetivo)
+    También avisa en silencio (una vez) si la web deja de poder leerse, y cuando se recupera.
+    """
+    slugs = {i["valor"]: i["slug"] for i in config["slugs"]}
+    alertables, descartadas = [], []
+    web_leida = False
+    web_fallo = False
+
+    for n, r in enumerate(candidatas):
+        if n > 0:
+            time.sleep(random.uniform(1, 3))
+        precio = precio_web(slugs[r["valor"]])
+        if precio is None:
+            web_fallo = True
+            print(f"  ⚠️ {moneda} {r['valor']}: no se pudo leer la web -> aviso SIN CONFIRMAR")
+            alertables.append({"valor": r["valor"], "precio_eur": r["precio_eur"], "ratio": r["ratio"], "confirmado": False})
+            continue
+        web_leida = True
+        ratio_web = r["valor"] / precio
+        if ratio_web >= umbral_compra * TOLERANCIA_WEB:
+            alertables.append({"valor": r["valor"], "precio_eur": precio, "ratio": ratio_web, "confirmado": True})
+        else:
+            print(f"  👻 {moneda} {r['valor']}: API {r['precio_eur']:.2f}€ vs web {precio:.2f}€ -> descartado")
+            descartadas.append({"valor": r["valor"], "precio_api": r["precio_eur"], "precio_web": precio})
+
+    # Salud de la lectura de la web (avisos silenciosos, una sola vez por racha)
+    if web_leida:
+        if estado_moneda.get("web_alertada"):
+            if send_telegram(f"✅ <b>Recuperado:</b> vuelvo a leer la web pública de Eneba ({config['bandera']} {moneda}).", silencioso=True):
+                estado_moneda["web_alertada"] = False
+    elif web_fallo and not estado_moneda.get("web_alertada"):
+        if send_telegram(
+            f"⚠️ <b>No puedo leer la web pública de Eneba</b> ({config['bandera']} {moneda}).\n"
+            "Seguiré avisando de las ofertas, marcadas como SIN CONFIRMAR.",
+            silencioso=True
+        ):
+            estado_moneda["web_alertada"] = True
+
+    return alertables, descartadas
 
 def procesar_alertas(moneda, config, resultados, estado, tipos_cambio):
     con_stock = [r for r in resultados if r["stock"] == "ok" and r["ratio"]]
@@ -626,28 +795,65 @@ def procesar_alertas(moneda, config, resultados, estado, tipos_cambio):
             debe_alertar = True
 
         if debe_alertar:
-            # Detectar empates de ratio maximo (Soporte multi-copa en alertas)
+            # Candidatas: la mejor tarjeta y las que empaten con ella (soporte multi-copa)
             empates = [r for r in con_stock if round(r["ratio"], 2) == round(mejor_ratio, 2)]
-            if len(empates) == 1:
-                txt_tarjeta = f"Tarjeta: {empates[0]['valor']} {moneda} por {empates[0]['precio_eur']:.2f}€"
-            else:
-                txt_tarjeta = "Tarjetas en empate:\n" + "\n".join([f"  • {t['valor']} {moneda} por {t['precio_eur']:.2f}€" for t in empates])
 
-            send_telegram(
-                f"🚨 <b>¡Arbitraje Cazado! {config['bandera']} {moneda}</b>\n"
-                f"Mejor ratio: <b>{mejor_ratio:.2f} {moneda}/€</b> (Objetivo: >={umbral_compra:.2f}{indicador_manual})\n"
-                f"{txt_tarjeta}"
-                f"{comparativa}"
-            )
-            estado_moneda["ultimo_ratio_alertado"] = mejor_ratio
-            estado_moneda["sobre_umbral"] = True
+            # Antes de avisar: comprobar el precio en la web pública y recalcular con él
+            alertables, descartadas = confirmar_en_web(moneda, config, empates, umbral_compra, estado_moneda)
+
+            # Fantasmas descartados: aviso silencioso, una sola vez por racha
+            if descartadas and not estado_moneda.get("fantasma_avisado"):
+                lin = [f"👻 <b>{config['bandera']} {moneda} · precio fantasma descartado</b>", ""]
+                for d in descartadas:
+                    lin.append(f"{d['valor']} {moneda} → API {d['precio_api']:.2f}€ · web {d['precio_web']:.2f}€")
+                if send_telegram("\n".join(lin), silencioso=True):
+                    estado_moneda["fantasma_avisado"] = True
+
+            if alertables:
+                alertables.sort(key=lambda a: -a["ratio"])
+                ratio_alerta = alertables[0]["ratio"]
+
+                def fila(a):
+                    return f"{a['valor']} {moneda} por {a['precio_eur']:.2f}€" + ("" if a["confirmado"] else " ⚠️")
+
+                if len(alertables) == 1:
+                    txt_tarjeta = f"Tarjeta: {fila(alertables[0])}"
+                else:
+                    txt_tarjeta = "Tarjetas en empate:\n" + "\n".join(f"  • {fila(a)}" for a in alertables)
+
+                if all(a["confirmado"] for a in alertables):
+                    txt_estado = "\n✅ Confirmado en la web de Eneba"
+                else:
+                    txt_estado = "\n⚠️ <b>SIN CONFIRMAR</b> (no he podido leer la web de Eneba). Compruébalo antes de comprar."
+
+                if tipo_cambio:
+                    margen_a = ((ratio_alerta / tipo_cambio) - 1) * 100
+                    signo_a = "+" if margen_a >= 0 else ""
+                    comparativa_alerta = f"\n💱 Cambio real: {tipo_cambio:.2f} {moneda}/€ ({signo_a}{margen_a:.1f}% vs mercado)"
+                else:
+                    comparativa_alerta = ""
+
+                send_telegram(
+                    f"🚨 <b>¡Arbitraje Cazado! {config['bandera']} {moneda}</b>\n"
+                    f"Mejor ratio: <b>{ratio_alerta:.2f} {moneda}/€</b> (Objetivo: >={umbral_compra:.2f}{indicador_manual})\n"
+                    f"{txt_tarjeta}"
+                    f"{txt_estado}"
+                    f"{comparativa_alerta}"
+                )
+                # Se guarda el ratio de la API (no el de la web) para que la comparación
+                # del anti-spam sea siempre entre cifras de la misma fuente.
+                estado_moneda["ultimo_ratio_alertado"] = mejor_ratio
+                estado_moneda["sobre_umbral"] = True
+                estado_moneda["fantasma_avisado"] = False
+            # Si todo se ha descartado como fantasma: no se marca sobre_umbral,
+            # así en la siguiente ejecución se vuelve a comprobar.
     else:
         estado_moneda["sobre_umbral"] = False
         estado_moneda["ultimo_ratio_alertado"] = None
+        estado_moneda["fantasma_avisado"] = False
 
     estado["monedas"][moneda] = estado_moneda
 
-# ─── MODIFICADO: REDUCCIÓN DE HISTORIAL Y LOG MENSUAL AUTOMÁTICO EN GITHUB ───
 def actualizar_precios_actuales(moneda, resultados, estado):
     """
     Guarda en estado["precios_actuales"][moneda] un diccionario {valor: precio_eur}
@@ -665,6 +871,7 @@ def actualizar_precios_actuales(moneda, resultados, estado):
     estado["precios_actuales"][moneda] = precios
 
 
+# ─── HISTORIAL (SOLO LOS ÚLTIMOS HISTORIAL_DIAS DÍAS) ───────────────────────────
 def guardar_historial(moneda, resultados, estado, ahora):
     con_stock = [r for r in resultados if r["stock"] == "ok" and r["ratio"]]
     if not con_stock:
@@ -679,82 +886,8 @@ def guardar_historial(moneda, resultados, estado, ahora):
         "mejor_precio_eur": round(mejor["precio_eur"], 4),
     })
     
-    # ⏱️ Mantener estado.json súper ligero: Solo guardamos los últimos 30 días en caliente
-    limite_caliente = (ahora - timedelta(days=30)).isoformat()
-    entradas_viejas = [h for h in estado["historial"] if h["timestamp"] < limite_caliente]
-    
-    if entradas_viejas:
-        # Agrupar entradas viejas por mes real (basado en timestamp de cada registro)
-        entradas_por_mes = defaultdict(list)
-        for e in entradas_viejas:
-            # Punto 7: Validar timestamp antes de procesar para evitar fallos por datos corruptos
-            try:
-                ts = e.get("timestamp", "")
-                if not ts or len(ts) < 7:
-                    print(f"⚠️ Entrada con timestamp inválido ignorada: {e}")
-                    continue
-                # Extraer año-mes del timestamp (formato ISO: "2026-06-11T...")
-                mes_key = ts[:7]  # "2026-06"
-                datetime.strptime(mes_key, "%Y-%m")  # Validar formato
-                entradas_por_mes[mes_key].append(e)
-            except Exception:
-                print(f"⚠️ Entrada con timestamp corrupto ignorada: {e}")
-                continue
-        
-        # Punto 2: Solo eliminar del historial principal si TODOS los archivados fueron exitosos
-        archivado_exitoso = True
-        for mes_key, grupo in entradas_por_mes.items():
-            fecha_mes = datetime.strptime(mes_key, "%Y-%m")
-            if not archivar_en_log_mensual(grupo, fecha_mes):
-                archivado_exitoso = False
-                print(f"⚠️ Archivado fallido para {mes_key}, no se eliminan entradas del historial principal.")
-        
-        if archivado_exitoso:
-            # Dejar únicamente lo nuevo (últimos 30 días) en el JSON principal
-            estado["historial"] = [h for h in estado["historial"] if h["timestamp"] >= limite_caliente]
-        else:
-            print("⚠️ No se limpió el historial principal por fallos en el archivado mensual.")
-
-def archivar_en_log_mensual(entradas, fecha_archivo):
-    """Guarda los registros antiguos en un archivo JSON independiente por Año_Mes en GitHub"""
-    nombre_archivo_mes = f"historial_{fecha_archivo.strftime('%Y_%m')}.json"
-    url_gh = f"https://api.github.com/repos/{GITHUB_REPO}/contents/{nombre_archivo_mes}"
-    
-    datos_archivo = []
-    sha_archivo = None
-    
-    # 1. Intentar descargar el archivo mensual si ya existe en el repositorio
-    res = safe_get(url_gh, headers=GITHUB_HEADERS, timeout=10)
-    if res and res.status_code == 200:
-        res_json = res.json()
-        sha_archivo = res_json.get("sha")
-        try:
-            datos_archivo = json.loads(base64.b64decode(res_json["content"]).decode("utf-8"))
-        except Exception:
-            datos_archivo = []
-    
-    # 2. Unir registros evitando duplicados basándonos en moneda y marca de tiempo exacta
-    timestamps_existentes = {(d["moneda"], d["timestamp"]) for d in datos_archivo}
-    for e in entradas:
-        if (e["moneda"], e["timestamp"]) not in timestamps_existentes:
-            datos_archivo.append(e)
-    
-    # 3. Guardar de nuevo la actualización del mes en tu repositorio de GitHub
-    contenido = json.dumps(datos_archivo, indent=2).encode("utf-8")
-    body = {
-        "message": f"Archivar registros antiguos en {nombre_archivo_mes}",
-        "content": base64.b64encode(contenido).decode("utf-8")
-    }
-    if sha_archivo: 
-        body["sha"] = sha_archivo
-    
-    res = safe_put(url_gh, headers=GITHUB_HEADERS, json=body, timeout=10)
-    if res and res.status_code in (200, 201):
-        print(f"Archivadas {len(entradas)} entradas viejas en {nombre_archivo_mes} 📦")
-        return True
-    else:
-        print(f"❌ Error al archivar en {nombre_archivo_mes}: {res.status_code if res else 'sin respuesta'}")
-        return False
+    # Solo se conservan los últimos HISTORIAL_DIAS días (lo anterior se descarta)
+    recortar_historial(estado, ahora)
 
 def debe_enviar_resumen(tipo, estado, ahora):
     ultimo = estado.get("resumenes", {}).get(f"ultimo_{tipo}")
@@ -920,7 +1053,15 @@ def main():
     hora_utc = ahora.hour
     es_lunes = ahora.weekday() == 0
 
-    estado = cargar_estado()
+    estado, fallo_lectura = cargar_estado()
+    if fallo_lectura:
+        print("🛑 No se ha podido leer estado.json. Esta ejecución se cancela sin guardar nada.")
+        send_telegram(
+            "⚠️ <b>No he podido leer el estado de GitHub.</b>\n"
+            "Cancelo esta ejecución sin guardar nada para no estropear el archivo. "
+            "Se reintentará en la siguiente."
+        )
+        sys.exit(1)
     tipos_cambio = get_tipo_cambio_real(list(MONEDAS.keys()), estado)
 
     # Punto 4: Avisar si no hay tipos de cambio disponibles
