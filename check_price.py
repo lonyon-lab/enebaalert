@@ -68,7 +68,7 @@ MONEDAS = {
             {"slug": "xbox-xbox-live-gift-card-3000-try-xbox-live-key-turkey", "valor": 3000},
             {"slug": "xbox-xbox-live-gift-card-5000-try-xbox-live-key-turkey", "valor": 5000},
             {"slug": "xbox-xbox-live-gift-card-7500-try-xbox-live-key-turkey", "valor": 7500},
-            {"slug": "xbox-xbox-live-gift-card-10-000-try-xbox-live-key-turkey", "valor": 10000},
+            {"slug": "xbox-xbox-live-gift-card-10000-try-xbox-live-key-turkey", "valor": 10000},
         ],
     },
     "BRL": {
@@ -939,9 +939,9 @@ def formatear_bloque_moneda(moneda, config, resultados, tipo_cambio, estado):
         elif r["stock"] != "ok":
             lineas.append(f"  {r['valor']} {moneda} → ⚫ Sin stock")
         elif round(r["ratio"], 2) == round(mejor_ratio, 2):  # Soporte multi-copa si empatan ratios
-            lineas.append(f"  🏆 <b>{r['valor']} {moneda} → {r['precio_eur']:.2f}€ → {r['ratio']:.2f} {moneda}/€</b>")
+            lineas.append(f"  🏆 <b>{r['valor']} {moneda} → {r['precio_eur']:.2f}€ → {r['ratio']:.2f} {moneda}/€</b>{' ⚠️' if r.get('web') is False else ''}")
         else:
-            lineas.append(f"  {r['valor']} {moneda} → {r['precio_eur']:.2f}€ → {r['ratio']:.2f} {moneda}/€")
+            lineas.append(f"  {r['valor']} {moneda} → {r['precio_eur']:.2f}€ → {r['ratio']:.2f} {moneda}/€{' ⚠️' if r.get('web') is False else ''}")
 
     # Mejora 1: margen manual (si existe y es válido, sobrescribe el objetivo mostrado)
     margen_manual, _ = obtener_margen_manual(moneda, estado)
@@ -963,14 +963,61 @@ def formatear_bloque_moneda(moneda, config, resultados, tipo_cambio, estado):
     lineas.append("")
     return lineas
 
-# ─── MODIFICADO: ACEPTA LOS RESULTADOS YA DESCARGADOS ─────────────────────────
+# Tiempo máximo que el resumen diario dedica a leer precios en la web (el resto usa la API, con ⚠️)
+LIMITE_WEB_RESUMEN_SEG = 480
+
+def precios_web_para_resumen(todos_resultados):
+    """
+    Devuelve (copia de los resultados con el precio que enseña la web de Eneba, leidos, fallidos).
+    La API da precios ~4,5 % por debajo de la web, así que para el resumen se lee la página de
+    cada tarjeta con stock. Si no se puede leer, se deja el precio de la API marcado con
+    web=False (⚠️). Si fallan 3 seguidas o se pasa del tiempo, se deja de leer la web.
+    """
+    inicio = time.time()
+    fallos_seguidos = 0
+    leidos = fallidos = 0
+    web_activa = True
+    salida = {}
+    for moneda, config in MONEDAS.items():
+        slugs = {i["valor"]: i["slug"] for i in config["slugs"]}
+        nuevos = []
+        for r in todos_resultados.get(moneda, []):
+            r2 = dict(r)
+            if r.get("stock") == "ok" and r.get("ratio"):
+                if web_activa and (time.time() - inicio > LIMITE_WEB_RESUMEN_SEG or fallos_seguidos >= 3):
+                    web_activa = False
+                    print("⚠️ Resumen: dejo de leer la web (3 fallos seguidos o tiempo agotado).")
+                if web_activa:
+                    time.sleep(random.uniform(2, 4))
+                    p = precio_web(slugs[r["valor"]])
+                    if p:
+                        r2["precio_eur"] = p
+                        r2["ratio"] = r["valor"] / p
+                        r2["web"] = True
+                        fallos_seguidos = 0
+                        leidos += 1
+                    else:
+                        r2["web"] = False
+                        fallos_seguidos += 1
+                        fallidos += 1
+                else:
+                    r2["web"] = False
+                    fallidos += 1
+            nuevos.append(r2)
+        salida[moneda] = nuevos
+    return salida, leidos, fallidos
+
+# ─── RESUMEN DIARIO: PRECIOS LEÍDOS DE LA WEB ─────────────────────────────────
 def enviar_resumen_diario(estado, ahora, tipos_cambio, todos_resultados, marcar=False):
     lineas = [f"📊 <b>Resumen diario Eneba — {ahora.strftime('%d/%m/%Y')}</b>\n"]
+    resultados_web, leidos, fallidos = precios_web_para_resumen(todos_resultados)
+    print(f"Resumen: {leidos} precios leídos de la web, {fallidos} con precio de la API.")
     for moneda, config in MONEDAS.items():
-        # En vez de llamar a la API otra vez, recuperamos los datos en caché de la Pasada Única
-        resultados = todos_resultados.get(moneda, [])
+        resultados = resultados_web.get(moneda, [])
         tipo_cambio = tipos_cambio.get(moneda)
         lineas += formatear_bloque_moneda(moneda, config, resultados, tipo_cambio, estado)
+    if fallidos:
+        lineas.append("⚠️ = no he podido leer la web: es el precio de la API, que suele estar ~4,5 % por debajo del real.")
     send_telegram("\n".join(lineas))
     # Mejora 2: solo marcar ultimo_diario si es un envío automático (no manual)
     if marcar:
