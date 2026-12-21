@@ -7,9 +7,10 @@
 #  - Estado: lectura en "raw" (sin el límite de 1 MB), JSON compacto, historial de
 #    HISTORIAL_DIAS días y recorte tras fusionar. Si no se puede leer estado.json,
 #    la ejecución se cancela y NO se guarda nada (antes empezaba de cero y lo pisaba).
-#  - Avisos falsos: antes de avisar se lee el precio de la web pública de la tarjeta y
-#    se recalcula el ratio con él. Fantasmas -> aviso silencioso "👻"; web ilegible ->
-#    aviso marcado "SIN CONFIRMAR".
+#  - Doble lectura: Eneba tiene ventanas de pocos minutos con precios ~4-5 % bajos en la API.
+#    Cada ejecución lee todo dos veces (SEGUNDOS_ENTRE_LECTURAS) y usa la lectura normal;
+#    si ambas están por debajo de la última normal conocida, no avisa ni guarda historial.
+#    Ya no se lee la web pública (desde GitHub da +1-2 % y devuelve 429).
 #  - abTests vacío (ABTESTS = []).
 
 # ─── SHA (ACTUALIZAR SI LA API FALLA) ────────────────────────────────────────
@@ -23,10 +24,12 @@ ABTESTS = []
 # Días de historial que se guardan en estado.json. Lo anterior se descarta.
 HISTORIAL_DIAS = 30
 
-# Antes de avisar, el bot mira el precio de la página pública de la tarjeta y
-# recalcula el ratio con ESE precio. Se avisa solo si sigue cumpliendo el objetivo
-# (con esta pequeña tolerancia para redondeos de céntimos).
-TOLERANCIA_WEB = 0.995
+# Doble lectura: Eneba tiene ventanas de pocos minutos en las que la API da los precios ~4-5 % bajos
+# (precio menos cashback). Cada ejecución lee los precios dos veces, con esta pausa entre lecturas,
+# y se queda con la lectura "normal" (la más alta si suben o bajan en bloque).
+SEGUNDOS_ENTRE_LECTURAS = 480
+UMBRAL_VENTANA = 1.03        # una lectura es "baja" si la otra es >= 3 % más alta en la mediana
+SOSPECHAS_MAX = 3            # ejecuciones seguidas "bajas respecto a la última normal" antes de aceptarlas
 
 # ─── MÁRGENES DINÁMICOS EXIGENTES (PORCENTAJES VS MERCADO) ──────────────────── ────────────────────
 # > 1.00 significa Arbitraje (ganas dinero frente al cambio oficial del banco).
@@ -436,7 +439,7 @@ GITHUB_HEADERS_RAW = {**GITHUB_HEADERS, "Accept": "application/vnd.github.raw+js
 
 def estado_vacio():
     return {"monedas": {}, "historial": [], "resumenes": {}, "stock": {},
-            "sha_error_alertado": False, "ultimos_tipos_cambio": {}}
+            "sha_error_alertado": False, "ultimos_tipos_cambio": {}, "referencia_normal": {}}
 
 def normalizar_estado(estado):
     for clave, defecto in estado_vacio().items():
@@ -625,110 +628,6 @@ def get_ratios_moneda(config, estado, ahora):
         time.sleep(random.uniform(0.3, 0.7))
     return resultados
 
-# ─── CONFIRMACIÓN CONTRA LA WEB PÚBLICA (ANTI-FANTASMA) ───────────────────────
-def _recoger_precios_json(obj, salida):
-    """Recorre un árbol JSON y añade a 'salida' todos los valores 'price' numéricos."""
-    if isinstance(obj, dict):
-        p = obj.get("price")
-        if p is not None:
-            try:
-                salida.append(float(str(p).replace(",", ".")))
-            except ValueError:
-                pass
-        for v in obj.values():
-            _recoger_precios_json(v, salida)
-    elif isinstance(obj, list):
-        for v in obj:
-            _recoger_precios_json(v, salida)
-
-def precio_web(slug):
-    """Precio en euros que enseña la página pública de la tarjeta. None si no se puede leer."""
-    cabeceras = {
-        "User-Agent": HEADERS["User-Agent"],
-        "Accept": "text/html,application/xhtml+xml",
-        "Accept-Language": "es-ES,es;q=0.9,en;q=0.8",
-    }
-    html = None
-    for url in (f"https://www.eneba.com/es/{slug}", f"https://www.eneba.com/{slug}"):
-        for intento in range(2):
-            try:
-                r = requests.get(url, headers=cabeceras, timeout=15)
-                if r.status_code == 200 and r.text:
-                    html = r.text
-                    break
-            except Exception as e:
-                print(f"  ⚠️ Error leyendo la web ({url}): {e}")
-            time.sleep(1.5)
-        if html:
-            break
-    if not html:
-        return None
-
-    precios = []
-    for m in re.finditer(r'<script[^>]*type="application/ld\+json"[^>]*>(.+?)</script>', html, re.DOTALL):
-        try:
-            data = json.loads(m.group(1))
-        except Exception:
-            continue
-        _recoger_precios_json(data, precios)
-    precios = [p for p in precios if p > 0]
-    if not precios:
-        return None
-
-    # Precio más repetido (el principal); en empate, el más barato.
-    centimos = [round(p * 100) for p in precios]
-    conteo = {}
-    for c in centimos:
-        conteo[c] = conteo.get(c, 0) + 1
-    maximo = max(conteo.values())
-    return min(c for c, n in conteo.items() if n == maximo) / 100
-
-def confirmar_en_web(moneda, config, candidatas, umbral_compra, estado_moneda):
-    """
-    Comprueba en la web pública las tarjetas candidatas a aviso y recalcula su ratio
-    con el precio de la web. Devuelve (alertables, descartadas):
-      alertables  -> lista de {valor, precio_eur, ratio, confirmado}
-                     (confirmado=False si no se pudo leer la web: se avisa "SIN CONFIRMAR")
-      descartadas -> lista de {valor, precio_api, precio_web} (la web no cumple el objetivo)
-    También avisa en silencio (una vez) si la web deja de poder leerse, y cuando se recupera.
-    """
-    slugs = {i["valor"]: i["slug"] for i in config["slugs"]}
-    alertables, descartadas = [], []
-    web_leida = False
-    web_fallo = False
-
-    for n, r in enumerate(candidatas):
-        if n > 0:
-            time.sleep(random.uniform(1, 3))
-        precio = precio_web(slugs[r["valor"]])
-        if precio is None:
-            web_fallo = True
-            print(f"  ⚠️ {moneda} {r['valor']}: no se pudo leer la web -> aviso SIN CONFIRMAR")
-            alertables.append({"valor": r["valor"], "precio_eur": r["precio_eur"], "ratio": r["ratio"], "confirmado": False})
-            continue
-        web_leida = True
-        ratio_web = r["valor"] / precio
-        if ratio_web >= umbral_compra * TOLERANCIA_WEB:
-            alertables.append({"valor": r["valor"], "precio_eur": precio, "ratio": ratio_web, "confirmado": True})
-        else:
-            print(f"  👻 {moneda} {r['valor']}: API {r['precio_eur']:.2f}€ vs web {precio:.2f}€ -> descartado")
-            descartadas.append({"valor": r["valor"], "precio_api": r["precio_eur"], "precio_web": precio})
-
-    # Salud de la lectura de la web (avisos silenciosos, una sola vez por racha)
-    if web_leida:
-        if estado_moneda.get("web_alertada"):
-            if send_telegram(f"✅ <b>Recuperado:</b> vuelvo a leer la web pública de Eneba ({config['bandera']} {moneda}).", silencioso=True):
-                estado_moneda["web_alertada"] = False
-    elif web_fallo and not estado_moneda.get("web_alertada"):
-        if send_telegram(
-            f"⚠️ <b>No puedo leer la web pública de Eneba</b> ({config['bandera']} {moneda}).\n"
-            "Seguiré avisando de las ofertas, marcadas como SIN CONFIRMAR.",
-            silencioso=True
-        ):
-            estado_moneda["web_alertada"] = True
-
-    return alertables, descartadas
-
 def procesar_alertas(moneda, config, resultados, estado, tipos_cambio):
     con_stock = [r for r in resultados if r["stock"] == "ok" and r["ratio"]]
     hay_api_error = any(r["stock"] in ("api_error", "sha_error") for r in resultados)
@@ -808,62 +707,24 @@ def procesar_alertas(moneda, config, resultados, estado, tipos_cambio):
             debe_alertar = True
 
         if debe_alertar:
-            # Candidatas: la mejor tarjeta y las que empaten con ella (soporte multi-copa)
+            # Detectar empates de ratio maximo (Soporte multi-copa en alertas)
             empates = [r for r in con_stock if round(r["ratio"], 2) == round(mejor_ratio, 2)]
+            if len(empates) == 1:
+                txt_tarjeta = f"Tarjeta: {empates[0]['valor']} {moneda} por {empates[0]['precio_eur']:.2f}€"
+            else:
+                txt_tarjeta = "Tarjetas en empate:\n" + "\n".join([f"  • {t['valor']} {moneda} por {t['precio_eur']:.2f}€" for t in empates])
 
-            # Antes de avisar: comprobar el precio en la web pública y recalcular con él
-            alertables, descartadas = confirmar_en_web(moneda, config, empates, umbral_compra, estado_moneda)
-
-            # Fantasmas descartados: aviso silencioso, una sola vez por racha
-            if descartadas and not estado_moneda.get("fantasma_avisado"):
-                lin = [f"👻 <b>{config['bandera']} {moneda} · precio fantasma descartado</b>", ""]
-                for d in descartadas:
-                    lin.append(f"{d['valor']} {moneda} → API {d['precio_api']:.2f}€ · web {d['precio_web']:.2f}€")
-                if send_telegram("\n".join(lin), silencioso=True):
-                    estado_moneda["fantasma_avisado"] = True
-
-            if alertables:
-                alertables.sort(key=lambda a: -a["ratio"])
-                ratio_alerta = alertables[0]["ratio"]
-
-                def fila(a):
-                    return f"{a['valor']} {moneda} por {a['precio_eur']:.2f}€" + ("" if a["confirmado"] else " ⚠️")
-
-                if len(alertables) == 1:
-                    txt_tarjeta = f"Tarjeta: {fila(alertables[0])}"
-                else:
-                    txt_tarjeta = "Tarjetas en empate:\n" + "\n".join(f"  • {fila(a)}" for a in alertables)
-
-                if all(a["confirmado"] for a in alertables):
-                    txt_estado = "\n✅ Confirmado en la web de Eneba"
-                else:
-                    txt_estado = "\n⚠️ <b>SIN CONFIRMAR</b> (no he podido leer la web de Eneba). Compruébalo antes de comprar."
-
-                if tipo_cambio:
-                    margen_a = ((ratio_alerta / tipo_cambio) - 1) * 100
-                    signo_a = "+" if margen_a >= 0 else ""
-                    comparativa_alerta = f"\n💱 Cambio real: {tipo_cambio:.2f} {moneda}/€ ({signo_a}{margen_a:.1f}% vs mercado)"
-                else:
-                    comparativa_alerta = ""
-
-                send_telegram(
-                    f"🚨 <b>¡Arbitraje Cazado! {config['bandera']} {moneda}</b>\n"
-                    f"Mejor ratio: <b>{ratio_alerta:.2f} {moneda}/€</b> (Objetivo: >={umbral_compra:.2f}{indicador_manual})\n"
-                    f"{txt_tarjeta}"
-                    f"{txt_estado}"
-                    f"{comparativa_alerta}"
-                )
-                # Se guarda el ratio de la API (no el de la web) para que la comparación
-                # del anti-spam sea siempre entre cifras de la misma fuente.
-                estado_moneda["ultimo_ratio_alertado"] = mejor_ratio
-                estado_moneda["sobre_umbral"] = True
-                estado_moneda["fantasma_avisado"] = False
-            # Si todo se ha descartado como fantasma: no se marca sobre_umbral,
-            # así en la siguiente ejecución se vuelve a comprobar.
+            send_telegram(
+                f"🚨 <b>¡Arbitraje Cazado! {config['bandera']} {moneda}</b>\n"
+                f"Mejor ratio: <b>{mejor_ratio:.2f} {moneda}/€</b> (Objetivo: >={umbral_compra:.2f}{indicador_manual})\n"
+                f"{txt_tarjeta}"
+                f"{comparativa}"
+            )
+            estado_moneda["ultimo_ratio_alertado"] = mejor_ratio
+            estado_moneda["sobre_umbral"] = True
     else:
         estado_moneda["sobre_umbral"] = False
         estado_moneda["ultimo_ratio_alertado"] = None
-        estado_moneda["fantasma_avisado"] = False
 
     estado["monedas"][moneda] = estado_moneda
 
@@ -939,9 +800,9 @@ def formatear_bloque_moneda(moneda, config, resultados, tipo_cambio, estado):
         elif r["stock"] != "ok":
             lineas.append(f"  {r['valor']} {moneda} → ⚫ Sin stock")
         elif round(r["ratio"], 2) == round(mejor_ratio, 2):  # Soporte multi-copa si empatan ratios
-            lineas.append(f"  🏆 <b>{r['valor']} {moneda} → {r['precio_eur']:.2f}€ → {r['ratio']:.2f} {moneda}/€</b>{' ⚠️' if r.get('web') is False else ''}")
+            lineas.append(f"  🏆 <b>{r['valor']} {moneda} → {r['precio_eur']:.2f}€ → {r['ratio']:.2f} {moneda}/€</b>")
         else:
-            lineas.append(f"  {r['valor']} {moneda} → {r['precio_eur']:.2f}€ → {r['ratio']:.2f} {moneda}/€{' ⚠️' if r.get('web') is False else ''}")
+            lineas.append(f"  {r['valor']} {moneda} → {r['precio_eur']:.2f}€ → {r['ratio']:.2f} {moneda}/€")
 
     # Mejora 1: margen manual (si existe y es válido, sobrescribe el objetivo mostrado)
     margen_manual, _ = obtener_margen_manual(moneda, estado)
@@ -963,61 +824,15 @@ def formatear_bloque_moneda(moneda, config, resultados, tipo_cambio, estado):
     lineas.append("")
     return lineas
 
-# Tiempo máximo que el resumen diario dedica a leer precios en la web (el resto usa la API, con ⚠️)
-LIMITE_WEB_RESUMEN_SEG = 480
-
-def precios_web_para_resumen(todos_resultados):
-    """
-    Devuelve (copia de los resultados con el precio que enseña la web de Eneba, leidos, fallidos).
-    La API da precios ~4,5 % por debajo de la web, así que para el resumen se lee la página de
-    cada tarjeta con stock. Si no se puede leer, se deja el precio de la API marcado con
-    web=False (⚠️). Si fallan 3 seguidas o se pasa del tiempo, se deja de leer la web.
-    """
-    inicio = time.time()
-    fallos_seguidos = 0
-    leidos = fallidos = 0
-    web_activa = True
-    salida = {}
-    for moneda, config in MONEDAS.items():
-        slugs = {i["valor"]: i["slug"] for i in config["slugs"]}
-        nuevos = []
-        for r in todos_resultados.get(moneda, []):
-            r2 = dict(r)
-            if r.get("stock") == "ok" and r.get("ratio"):
-                if web_activa and (time.time() - inicio > LIMITE_WEB_RESUMEN_SEG or fallos_seguidos >= 3):
-                    web_activa = False
-                    print("⚠️ Resumen: dejo de leer la web (3 fallos seguidos o tiempo agotado).")
-                if web_activa:
-                    time.sleep(random.uniform(2, 4))
-                    p = precio_web(slugs[r["valor"]])
-                    if p:
-                        r2["precio_eur"] = p
-                        r2["ratio"] = r["valor"] / p
-                        r2["web"] = True
-                        fallos_seguidos = 0
-                        leidos += 1
-                    else:
-                        r2["web"] = False
-                        fallos_seguidos += 1
-                        fallidos += 1
-                else:
-                    r2["web"] = False
-                    fallidos += 1
-            nuevos.append(r2)
-        salida[moneda] = nuevos
-    return salida, leidos, fallidos
-
-# ─── RESUMEN DIARIO: PRECIOS LEÍDOS DE LA WEB ─────────────────────────────────
-def enviar_resumen_diario(estado, ahora, tipos_cambio, todos_resultados, marcar=False):
+# ─── RESUMEN DIARIO ───────────────────────────────────────────────────────────
+def enviar_resumen_diario(estado, ahora, tipos_cambio, todos_resultados, marcar=False, sospechosas=()):
     lineas = [f"📊 <b>Resumen diario Eneba — {ahora.strftime('%d/%m/%Y')}</b>\n"]
-    resultados_web, leidos, fallidos = precios_web_para_resumen(todos_resultados)
-    print(f"Resumen: {leidos} precios leídos de la web, {fallidos} con precio de la API.")
     for moneda, config in MONEDAS.items():
-        resultados = resultados_web.get(moneda, [])
+        resultados = todos_resultados.get(moneda, [])
         tipo_cambio = tipos_cambio.get(moneda)
         lineas += formatear_bloque_moneda(moneda, config, resultados, tipo_cambio, estado)
-    if fallidos:
-        lineas.append("⚠️ = no he podido leer la web: es el precio de la API, que suele estar ~4,5 % por debajo del real.")
+        if moneda in sospechosas:
+            lineas.append(f"  ⚠️ {moneda}: precios posiblemente bajos (~4-5 % bajo el real) en esta lectura.\n")
     send_telegram("\n".join(lineas))
     # Mejora 2: solo marcar ultimo_diario si es un envío automático (no manual)
     if marcar:
@@ -1108,6 +923,75 @@ def actualizar_estado_try_publico(todos_resultados, tipos_cambio_eur, ahora):
         print(f"Error en actualizar_estado_try_publico: {e}")
 
 # ─── MODIFICADO: CONTROLADOR PRINCIPAL CON PASADA ÚNICA ───────────────────────
+# ─── DOBLE LECTURA ────────────────────────────────────────────────────────────
+def precios_ok(resultados):
+    return {r["valor"]: r["precio_eur"] for r in resultados if r.get("stock") == "ok" and r.get("precio_eur")}
+
+def cociente_mediano(antes, despues):
+    """Mediana de despues/antes sobre las tarjetas comunes. None si hay menos de 3."""
+    c = sorted(despues[v] / antes[v] for v in antes if v in despues and antes[v] > 0)
+    if len(c) < 3:
+        return None
+    m = len(c) // 2
+    return c[m] if len(c) % 2 else (c[m - 1] + c[m]) / 2
+
+def releer_precios(config, resultados1, estado):
+    """2.ª lectura solo de las tarjetas que tenían stock en la 1.ª (no toca el control de stock)."""
+    slugs = {i["valor"]: i["slug"] for i in config["slugs"]}
+    salida = []
+    for r in resultados1:
+        if r.get("stock") != "ok":
+            salida.append(dict(r))
+            continue
+        cents, st = get_price(slugs[r["valor"]], estado)
+        if st == "ok":
+            eur = cents / 100
+            salida.append({"valor": r["valor"], "precio_eur": eur, "ratio": r["valor"] / eur, "stock": "ok"})
+        else:
+            salida.append({"valor": r["valor"], "precio_eur": None, "ratio": None,
+                           "stock": "api_error" if st != "sin_stock" else "sin_stock"})
+        time.sleep(random.uniform(0.3, 0.7))
+    return salida
+
+def elegir_lectura(moneda, res1, res2, estado):
+    """
+    Elige la lectura normal entre las dos. Devuelve (resultados, sospechosa).
+    sospechosa=True -> las dos salen un >=3 % por debajo de la última lectura normal conocida:
+    no se avisa ni se guarda historial en esta ejecución (salvo que se repita SOSPECHAS_MAX veces).
+    """
+    p1, p2 = precios_ok(res1), precios_ok(res2)
+    r = cociente_mediano(p1, p2)
+    refs = estado.setdefault("referencia_normal", {})
+    ref = refs.get(moneda) or {}
+    ref_precios = {int(k): v for k, v in (ref.get("precios") or {}).items()}
+
+    if r is not None and r >= UMBRAL_VENTANA:
+        print(f"  {moneda}: la 2.ª lectura es {100*(r-1):.1f} % más alta -> la 1.ª estaba en ventana baja. Uso la 2.ª.")
+        elegidos, normal_confirmada = res2, True
+    elif r is not None and r <= 1 / UMBRAL_VENTANA:
+        print(f"  {moneda}: la 2.ª lectura es {100*(1-r):.1f} % más baja -> la 2.ª está en ventana baja. Uso la 1.ª.")
+        elegidos, normal_confirmada = res1, True
+    else:
+        txt = "no concluyente (muy pocas tarjetas)" if r is None else f"misma situación (2.ª/1.ª = {r:.3f})"
+        print(f"  {moneda}: las dos lecturas coinciden: {txt}. Uso la 2.ª.")
+        elegidos, normal_confirmada = (res2 if p2 else res1), False
+
+    p_el = precios_ok(elegidos)
+    if not normal_confirmada and ref_precios:
+        rr = cociente_mediano(ref_precios, p_el)
+        if rr is not None and rr <= 1 / UMBRAL_VENTANA:
+            sospechas = ref.get("sospechas", 0) + 1
+            if sospechas < SOSPECHAS_MAX:
+                ref["sospechas"] = sospechas
+                refs[moneda] = ref
+                print(f"  ⚠️ {moneda}: las dos lecturas están {100*(1-rr):.1f} % por debajo de la última normal "
+                      f"({sospechas}/{SOSPECHAS_MAX}). Posible ventana larga: no se evalúa esta ejecución.")
+                return elegidos, True
+            print(f"  {moneda}: {SOSPECHAS_MAX} ejecuciones seguidas por debajo de la última normal: lo acepto como nuevo nivel.")
+    if p_el:
+        refs[moneda] = {"precios": {str(k): v for k, v in p_el.items()}, "sospechas": 0}
+    return elegidos, False
+
 def main():
     ahora = datetime.now(timezone.utc)
     hora_utc = ahora.hour
@@ -1132,25 +1016,42 @@ def main():
     accion = os.environ.get("INPUT_ACCION", "").lower().strip()
     resumen_forzado = accion in PALABRAS_RESUMEN
 
-    # 🚀 [PASADA ÚNICA]: Consultamos Eneba UNA SOLA VEZ al principio del script
-    todos_resultados = {}
-    print("🚀 Iniciando escaneo único de mercados en Eneba...")
+    # 🚀 DOBLE LECTURA: la API de Eneba tiene ventanas de pocos minutos con precios ~4-5 % bajos.
+    # Se lee todo dos veces, separado por SEGUNDOS_ENTRE_LECTURAS, y se usa la lectura normal.
+    lectura1 = {}
+    print("🚀 1.ª lectura de mercados en Eneba...")
     for moneda, config in MONEDAS.items():
         print(f"  Obteniendo {moneda}...")
-        todos_resultados[moneda] = get_ratios_moneda(config, estado, ahora)
+        lectura1[moneda] = get_ratios_moneda(config, estado, ahora)
         # Punto 2: Si el SHA es inválido, abortar toda la ejecución tras el primer fallo
         if estado.get("sha_error_alertado"):
             print("🛑 SHA inválido detectado. Abortando escaneo para evitar spam.")
             guardar_estado(estado)
             return
 
+    print(f"⏳ Espero {SEGUNDOS_ENTRE_LECTURAS // 60} min para la 2.ª lectura...")
+    time.sleep(SEGUNDOS_ENTRE_LECTURAS)
+    print("🚀 2.ª lectura...")
+    todos_resultados = {}
+    sospechosas = set()
+    for moneda, config in MONEDAS.items():
+        res2 = releer_precios(config, lectura1[moneda], estado)
+        if estado.get("sha_error_alertado"):
+            print("🛑 SHA inválido detectado en la 2.ª lectura. Abortando.")
+            guardar_estado(estado)
+            return
+        todos_resultados[moneda], sosp = elegir_lectura(moneda, lectura1[moneda], res2, estado)
+        if sosp:
+            sospechosas.add(moneda)
+
     # Si se pulsa el botón manual, procesa el resumen con los datos frescos y corta ejecución
     if resumen_forzado:
         print(f"Resumen forzado por acción: {accion}")
         # Mejora 2: marcar=False para que el resumen automático del día siga enviándose
-        enviar_resumen_diario(estado, ahora, tipos_cambio, todos_resultados, marcar=False)
+        enviar_resumen_diario(estado, ahora, tipos_cambio, todos_resultados, marcar=False, sospechosas=sospechosas)
         guardar_estado(estado)
-        actualizar_estado_try_publico(todos_resultados, tipos_cambio, ahora)
+        if "TRY" not in sospechosas:
+            actualizar_estado_try_publico(todos_resultados, tipos_cambio, ahora)
         return
 
     # Turno del informe semanal (Solo lee el historial de GitHub, no consume red)
@@ -1161,17 +1062,21 @@ def main():
     # Turno del informe diario: Usa los datos guardados en memoria, tardando 0 segundos adicionales
     if hora_utc >= 9 and debe_enviar_resumen("diario", estado, ahora):
         print("Enviando resumen diario...")
-        enviar_resumen_diario(estado, ahora, tipos_cambio, todos_resultados, marcar=True)
+        enviar_resumen_diario(estado, ahora, tipos_cambio, todos_resultados, marcar=True, sospechosas=sospechosas)
 
     # Bucle de evaluación de alertas e historial usando los datos ya cacheados
     for moneda, config in MONEDAS.items():
+        if moneda in sospechosas:
+            print(f"⚠️ {moneda}: lectura sospechosa (posible ventana larga de precios bajos): sin alertas ni historial.")
+            continue
         resultados = todos_resultados[moneda]
         procesar_alertas(moneda, config, resultados, estado, tipos_cambio)
         guardar_historial(moneda, resultados, estado, ahora)
         actualizar_precios_actuales(moneda, resultados, estado)
 
     guardar_estado(estado)
-    actualizar_estado_try_publico(todos_resultados, tipos_cambio, ahora)
+    if "TRY" not in sospechosas:
+        actualizar_estado_try_publico(todos_resultados, tipos_cambio, ahora)
 
 if __name__ == "__main__":
     main()
