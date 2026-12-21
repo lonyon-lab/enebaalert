@@ -13,15 +13,15 @@ Además guarda, para ver de dónde sale cada número:
   - desde qué país/red sale este servidor (ipinfo.io)
 Resultado: una tabla por Telegram y un archivo JSON con todo el detalle.
 """
-import json, re, time, random
+import html, json, re, time, random
 import requests
 import check_price as cp
 
 MONEDA = "BRL"
 # Precios de tu captura de la web (eneba.com/es ... brl, 20/12/2026 ~23:10)
-REF = {5: 0.78, 10: 1.59, 15: 2.39, 20: 3.27, 25: 3.98, 29: 8.67, 30: 9.85,
+REF = {5: 0.78, 10: 1.59, 15: 2.39, 20: 3.28, 25: 3.89, 29: 8.67, 30: 9.85,
        40: 6.54, 50: 7.96, 60: 9.64, 70: 11.21, 100: 15.95, 200: 31.81}
-DETALLE_API = (5, 15)   # tarjetas de las que se guardan las ofertas completas
+DETALLE_API = (5, 15, 70)   # 5 y 70 salen un ~5 % bajo la web; 15 un ~4,4 %: se guardan completas
 
 
 def api_edges(slug):
@@ -43,7 +43,10 @@ def api_edges(slug):
     if "errors" in data:
         return None, str(data["errors"])[:200]
     try:
-        return data["data"]["productNoCache"]["auctions"]["edges"], None
+        prod = data["data"]["productNoCache"]
+        resto = {k: v for k, v in prod.items() if k != "auctions"}
+        otros = {k: v for k, v in (prod.get("auctions") or {}).items() if k != "edges"}
+        return prod["auctions"]["edges"], {"producto": resto, "auctions_otros": otros}
     except (KeyError, TypeError):
         return None, "sin edges (sin stock o slug erróneo)"
 
@@ -56,12 +59,12 @@ def leer_web(slug, ref, con_idioma=True):
     try:
         r = requests.get(url, headers=cab, timeout=20)
         out.update(status=r.status_code, url_final=r.url, bytes=len(r.text))
-        html = r.text
+        pagina = r.text
     except Exception as e:
         out["error"] = str(e)[:150]
         return out
     precios = []
-    for m in re.finditer(r'<script[^>]*type="application/ld\+json"[^>]*>(.+?)</script>', html, re.DOTALL):
+    for m in re.finditer(r'<script[^>]*type="application/ld\+json"[^>]*>(.+?)</script>', pagina, re.DOTALL):
         try:
             cp._recoger_precios_json(json.loads(m.group(1)), precios)
         except Exception:
@@ -76,7 +79,7 @@ def leer_web(slug, ref, con_idioma=True):
         out["precio_bot"] = min(c for c, n in cuenta.items() if n == mx) / 100
     # ¿aparece el precio de tu captura en el HTML?
     patron = r"\b" + f"{ref:.2f}".replace(".", "[.,]") + r"\b"
-    out["captura_en_html"] = bool(re.search(patron, html))
+    out["captura_en_html"] = bool(re.search(patron, pagina))
     return out
 
 
@@ -100,9 +103,13 @@ def main():
         if v not in REF:
             continue
         ref = REF[v]
-        edges, err = api_edges(slug)
+        edges, extra = api_edges(slug)
         api = None
-        reg = {"slug": slug, "api_error": err}
+        reg = {"slug": slug}
+        if edges is None:
+            reg["api_error"] = extra
+        elif v in DETALLE_API:
+            reg["api_producto"] = extra
         if edges is not None:
             ok = [e["node"] for e in edges
                   if e["node"].get("isInStock") and e["node"].get("isCurrentlyAvailable")
@@ -138,8 +145,25 @@ def main():
     cab = (f"🔬 <b>Diagnóstico {MONEDA}</b>\nServidor: {srv.get('country')} · {srv.get('org')}\n"
            f"API% / web% = diferencia frente a tu captura. Media API {media(da)} · media web {media(dw)}\n\n")
     cp.send_telegram(cab + "<pre>" + "\n".join(lin) + "</pre>")
-    cp.send_telegram_file("diagnostico_brl.json", json.dumps(detalle, indent=1, ensure_ascii=False).encode("utf-8"),
-                          caption="Detalle del diagnóstico (ofertas de la API y precios de la web)")
+    texto_json = json.dumps(detalle, indent=1, ensure_ascii=False)
+    with open("diagnostico_brl.json", "w", encoding="utf-8") as f:
+        f.write(texto_json)          # también queda como artefacto del workflow
+    try:
+        r = requests.post(f"https://api.telegram.org/bot{cp.TOKEN}/sendDocument",
+                          data={"chat_id": cp.CHAT_ID, "caption": "Detalle del diagnóstico (API y web)"},
+                          files={"document": ("diagnostico_brl.json", texto_json.encode("utf-8"), "application/json")},
+                          timeout=30)
+        print("Archivo a Telegram:", r.status_code, r.text[:150])
+    except Exception as e:
+        print("No se pudo enviar el archivo:", e)
+    # Los campos clave también como texto (por si el archivo no se ve)
+    for v in DETALLE_API:
+        reg = detalle["tarjetas"].get(str(v), {})
+        trozo = {"api_producto": reg.get("api_producto"), "ofertas": reg.get("api_3_mas_baratas", [])[:2],
+                 "web_precios_ldjson": reg.get("web_es", {}).get("precios_ldjson"),
+                 "captura_en_html": reg.get("web_es", {}).get("captura_en_html")}
+        t = json.dumps(trozo, ensure_ascii=False, separators=(",", ":"))
+        cp.send_telegram(f"🔬 <b>{MONEDA} {v}</b>\n<pre>{html.escape(t[:3500])}</pre>")
 
 
 if __name__ == "__main__":
