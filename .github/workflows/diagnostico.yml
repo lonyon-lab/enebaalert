@@ -18,3 +18,10 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
         run: python diagnostico.py
+      - name: Guardar detalle
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: diagnostico
+          path: diagnostico_brl.json
+          if-no-files-found: ignore
